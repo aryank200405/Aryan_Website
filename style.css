@@ -3410,3 +3410,168 @@ body[data-page="journey"].terminal-mode
 }
 
 /* END OF PERSONAL JOURNEY DESIGN */
+
+
+
+/* =========================================== */
+/* MY JOURNEY - CHAPTER PHOTOGRAPHS             */
+/* =========================================== */
+
+#chapter-01 {
+    --chapter-image: url("images/journey/kuwait.jpg");
+}
+
+#chapter-02 {
+    --chapter-image: url("images/journey/cricket.jpg");
+}
+
+#chapter-03 {
+    --chapter-image: url("images/journey/canada.jpg");
+}
+
+#chapter-04 {
+    --chapter-image: url("images/journey/career.jpg");
+}
+
+#chapter-05 {
+    --chapter-image: url("images/journey/technology.jpg");
+}
+
+#chapter-06 {
+    --chapter-image: url("images/journey/glamping.jpg");
+}
+
+
+/* PHOTOGRAPH DESIGN */
+
+body[data-page="journey"]
+.journey-chapter[id] .journey-chapter-art,
+
+body[data-page="journey"].terminal-mode
+.journey-chapter[id] .journey-chapter-art {
+
+    min-height: 260px;
+
+    background-image:
+        linear-gradient(
+            135deg,
+            rgba(8, 20, 35, 0.65),
+            rgba(8, 20, 35, 0.15)
+        ),
+        var(--chapter-image);
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    transition: background-size 0.5s ease;
+}
+
+
+/* REMOVE OLD DECORATIVE GRAPHICS */
+
+.journey-chapter-art::before {
+    opacity: 0;
+}
+
+.journey-chapter-art i {
+    display: none;
+}
+
+
+/* CHAPTER NUMBER OVER PHOTOGRAPH */
+
+.journey-chapter-art strong {
+    color: white;
+    opacity: 0.95;
+
+    text-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.7);
+}
+
+
+/* CHAPTER LABEL */
+
+.journey-chapter-art span {
+    padding: 8px 12px;
+
+    background: rgba(10, 20, 35, 0.65);
+    backdrop-filter: blur(8px);
+
+    color: white;
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 6px;
+}
+
+
+/* PHOTOGRAPH HOVER EFFECT */
+
+.journey-chapter:hover {
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 18px 35px rgba(10, 25, 45, 0.2);
+}
+
+
+/* DESKTOP PHOTOGRAPHS */
+
+@media (min-width: 1001px) {
+
+    body[data-page="journey"]
+    .journey-chapter[id] .journey-chapter-art {
+
+        min-height: 280px;
+
+    }
+
+}
+
+
+/* TABLET PHOTOGRAPHS */
+
+@media (min-width: 600px) and (max-width: 1000px) {
+
+    body[data-page="journey"]
+    .journey-chapter[id] .journey-chapter-art {
+
+        min-height: 220px;
+
+    }
+
+}
+
+
+/* MOBILE PHOTOGRAPHS */
+
+@media (max-width: 599px) {
+
+    body[data-page="journey"]
+    .journey-chapter[id] .journey-chapter-art {
+
+        min-height: 210px;
+
+    }
+
+    .journey-chapter-art strong {
+        font-size: 3.5rem;
+    }
+
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .journey-chapter:hover {
+        transform: none;
+    }
+
+    .journey-chapter-art {
+        transition: none;
+    }
+
+}
+
