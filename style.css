@@ -2915,3 +2915,498 @@ body.terminal-mode .experience-card {
 /* ================================================= */
 /* END OF STYLESHEET                                 */
 /* ================================================= */
+
+
+
+/* ================================================= */
+/* MY JOURNEY - PERSONAL EDITORIAL DESIGN             */
+/* ================================================= */
+
+body[data-page="journey"] .journey-hero {
+    padding-block: clamp(64px, 9vw, 112px);
+}
+
+.journey-byline {
+    font-size: 11px;
+    letter-spacing: .16em;
+    font-weight: 700;
+    color: var(--blue);
+    margin: 24px 0 0;
+}
+
+.journey-eyebrow {
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+
+/* CHAPTER QUICK NAVIGATION */
+
+.journey-chapter-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    justify-content: center;
+    margin: 0 0 32px;
+}
+
+.journey-chapter-nav a {
+    padding: 8px 12px;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+
+    color: var(--accent);
+    background: var(--card);
+
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+
+    transition:
+        background .25s,
+        color .25s,
+        transform .25s;
+}
+
+.journey-chapter-nav a:hover,
+.journey-chapter-nav a:focus-visible {
+    background: var(--navy);
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+/* CHAPTER CARD GRID */
+
+.journey-chapter-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: start;
+}
+
+.journey-chapter {
+    min-width: 0;
+    scroll-margin-top: 110px;
+    overflow: hidden;
+
+    background: var(--card);
+
+    border: 1px solid var(--line);
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px #102b4710;
+
+    transition:
+        transform .3s,
+        box-shadow .3s;
+}
+
+.journey-chapter:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px #102b4725;
+}
+
+.journey-chapter:target {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
+
+/* DECORATIVE CHAPTER ART */
+
+.journey-chapter-art {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    min-height: 135px;
+    padding: 22px;
+
+    background: linear-gradient(
+        135deg,
+        #102036,
+        #365e80
+    );
+
+    color: #d9ecff;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.journey-chapter:nth-child(3n+2)
+.journey-chapter-art {
+    background: linear-gradient(
+        135deg,
+        #172b3c,
+        #4b687b
+    );
+}
+
+.journey-chapter:nth-child(3n)
+.journey-chapter-art {
+    background: linear-gradient(
+        135deg,
+        #142238,
+        #496285
+    );
+}
+
+
+/* BACKGROUND GRID */
+
+.journey-chapter-art::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background-image:
+        linear-gradient(
+            #ffffff12 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            #ffffff12 1px,
+            transparent 1px
+        );
+
+    background-size: 24px 24px;
+}
+
+.journey-chapter-art span {
+    font: 600 12px "Space Grotesk", sans-serif;
+    letter-spacing: .15em;
+}
+
+.journey-chapter-art strong {
+    font: 700 clamp(3rem, 8vw, 5.5rem)/1
+        "Space Grotesk", sans-serif;
+
+    letter-spacing: -.08em;
+    color: #d9ecff;
+    opacity: .85;
+}
+
+
+/* ANIMATED CHAPTER GRAPHICS */
+
+.journey-chapter-art i {
+    position: absolute;
+
+    width: 140px;
+    height: 140px;
+
+    border: 1px solid #b5d9ff50;
+    border-radius: 50%;
+
+    left: 20%;
+    top: 35%;
+    z-index: -1;
+
+    box-shadow:
+        0 0 0 16px #b5d9ff12,
+        0 0 0 34px #b5d9ff0b;
+
+    transition: transform .6s;
+}
+
+.journey-chapter:hover .journey-chapter-art i {
+    transform: scale(1.25);
+}
+
+.journey-chapter-art::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        110deg,
+        transparent 20%,
+        #ffffff12 50%,
+        transparent 80%
+    );
+
+    transform: translateX(-100%);
+    transition: transform .7s ease;
+    pointer-events: none;
+}
+
+.journey-chapter:hover .journey-chapter-art::after {
+    transform: translateX(100%);
+}
+
+
+/* CHAPTER TYPOGRAPHY */
+
+.journey-chapter-body {
+    padding: 26px;
+}
+
+.journey-chapter-body h3 {
+    font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+    letter-spacing: -.025em;
+    margin-bottom: 14px;
+}
+
+.journey-lead {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* EXPANDABLE CHAPTERS */
+
+.journey-chapter details {
+    border-top: 1px solid var(--line);
+    margin-top: 18px;
+    padding-top: 12px;
+}
+
+.journey-chapter summary {
+    cursor: pointer;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    color: var(--accent);
+    background: var(--surface);
+
+    padding: 12px;
+    border-radius: 7px;
+
+    transition:
+        background .3s,
+        color .3s;
+}
+
+.journey-chapter summary:hover {
+    background: var(--navy);
+    color: white;
+}
+
+.journey-chapter details[open] summary {
+    margin-bottom: 15px;
+    background: var(--navy);
+    color: white;
+}
+
+.journey-chapter details p {
+    font-size: 15px;
+    line-height: 1.85;
+    color: var(--muted);
+
+    animation: journeyTextReveal .4s ease both;
+}
+
+@keyframes journeyTextReveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* PERSONAL PHILOSOPHY QUOTE */
+
+.journey-quote {
+    background: var(--navy);
+    color: #e8f2fc;
+
+    border-left: 4px solid var(--blue);
+    border-radius: 12px;
+
+    padding: clamp(24px, 5vw, 46px);
+    margin: 25px 0;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.journey-quote blockquote {
+    position: relative;
+
+    margin: 0 0 15px;
+
+    font: 500 clamp(1.3rem, 3vw, 2rem)/1.5
+        "Space Grotesk", sans-serif;
+}
+
+.journey-quote p {
+    font-size: 12px;
+    color: var(--blue);
+    margin: 0;
+}
+
+
+/* TIMELINE HOVER EFFECTS */
+
+body[data-page="journey"] .journey-timeline article {
+    transition:
+        transform .3s,
+        box-shadow .3s,
+        border-color .3s;
+}
+
+body[data-page="journey"] .journey-timeline article:hover {
+    border-color: var(--accent);
+    transform: translateX(5px);
+}
+
+
+/* TERMINAL MODE */
+
+body[data-page="journey"].terminal-mode
+.journey-chapter .journey-chapter-art {
+    background: linear-gradient(
+        135deg,
+        #0b2119,
+        #285440
+    );
+}
+
+body[data-page="journey"].terminal-mode
+.journey-chapter-art strong {
+    color: #93f6bd;
+}
+
+body[data-page="journey"].terminal-mode
+.journey-chapter {
+    border-color: #325748;
+}
+
+body[data-page="journey"].terminal-mode
+.journey-chapter-art i {
+    border-color: #65ffb355;
+
+    box-shadow:
+        0 0 0 16px #65ffb312,
+        0 0 0 34px #65ffb30b;
+}
+
+
+/* ================================================= */
+/* JOURNEY - DESKTOP MEDIA QUERY                     */
+/* ================================================= */
+
+@media (min-width: 1001px) {
+
+    .journey-chapter-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px;
+    }
+
+}
+
+
+/* ================================================= */
+/* JOURNEY - TABLET MEDIA QUERY                      */
+/* ================================================= */
+
+@media (min-width: 600px) and (max-width: 1000px) {
+
+    .journey-chapter-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .journey-chapter-body {
+        padding: 20px;
+    }
+
+    .journey-chapter-art {
+        min-height: 120px;
+        padding: 18px;
+    }
+
+}
+
+
+/* ================================================= */
+/* JOURNEY - MOBILE MEDIA QUERY                      */
+/* ================================================= */
+
+@media (max-width: 599px) {
+
+    .journey-chapter-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .journey-chapter-body {
+        padding: 20px;
+    }
+
+    .journey-chapter {
+        scroll-margin-top: 80px;
+    }
+
+    .journey-chapter-nav {
+        justify-content: flex-start;
+    }
+
+    .journey-chapter-nav a {
+        font-size: 11px;
+    }
+
+    .journey-chapter-art {
+        min-height: 115px;
+        padding: 18px;
+    }
+
+    body[data-page="journey"]
+    .journey-hero .hero-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .journey-byline {
+        font-size: 10px;
+    }
+
+    .journey-chapter details p {
+        font-size: 14px;
+    }
+
+}
+
+
+/* ACCESSIBILITY - REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .journey-chapter,
+    .journey-chapter-art i,
+    .journey-chapter-art::after,
+    .journey-chapter-nav a {
+        transition: none;
+    }
+
+    .journey-chapter:hover,
+    .journey-chapter:hover .journey-chapter-art i,
+    .journey-chapter-nav a:hover {
+        transform: none;
+    }
+
+    .journey-chapter details p {
+        animation: none;
+    }
+
+}
+
+/* END OF PERSONAL JOURNEY DESIGN */

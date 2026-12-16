@@ -1,338 +1,1065 @@
+
 <!DOCTYPE html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <meta content="A personal journal about learning, technology, work and professional growth." name="description"/>
-  <title>
-   My Journey | Aryan Kapoor
-  </title>
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect"/>
-  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-  <link href="style.css?v=20261216" rel="stylesheet"/>
- </head>
- <body data-page="journey">
-  <a class="skip-link" href="#mainContent">
-   Skip to content
-  </a>
-  <div aria-hidden="true" id="scrollProgress">
-  </div>
-  <div aria-hidden="true" id="cursorGlow">
-  </div>
-  <!-- Desktop navigation -->
-  <header id="desktopMenu">
-   <div class="nav-shell">
-    <a class="nav-brand" href="index.html#home">
-     <span class="brand-symbol">
-      &gt;_
-     </span>
-     ARYAN.K
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="From Kuwait and competitive cricket to Canada, data analytics, business and personal growth.">
+
+    <title>My Journey | Aryan Kapoor</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css?v=20261216-journey2">
+</head>
+
+<body data-page="journey">
+
+    <a class="skip-link" href="#mainContent">
+        Skip to content
     </a>
-    <nav aria-label="Main navigation">
-     <a href="index.html#home">
-      Home
-     </a>
-     <a href="index.html#about">
-      About
-     </a>
-     <a href="projects.html">
-      Projects
-     </a>
-     <a href="index.html#skills">
-      Skills
-     </a>
-     <a href="strengths.html">
-      Strengths
-     </a>
-     <a href="journey.html">
-      My Journey
-     </a>
-     <a href="index.html#contact">
-      Contact
-     </a>
+
+    <div id="scrollProgress" aria-hidden="true"></div>
+    <div id="cursorGlow" aria-hidden="true"></div>
+
+    <!-- DESKTOP NAVIGATION -->
+
+    <header id="desktopMenu">
+        <div class="nav-shell">
+
+            <a class="nav-brand" href="index.html#home">
+                <span class="brand-symbol">&gt;_</span>
+                ARYAN.K
+            </a>
+
+            <nav aria-label="Main navigation">
+                <a href="index.html#home">Home</a>
+                <a href="index.html#about">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="index.html#skills">Skills</a>
+                <a href="strengths.html">Strengths</a>
+                <a href="journey.html">My Journey</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+
+            <div class="nav-status">
+                <span class="status-dot"></span>
+                ONLINE
+            </div>
+
+        </div>
+    </header>
+
+    <!-- MOBILE NAVIGATION -->
+
+    <header id="mobileHeader">
+
+        <a class="mobile-brand" href="index.html#home">
+            <span>&gt;_</span> ARYAN.K
+        </a>
+
+        <button id="hamburger"
+                type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="mobileMenu">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+    </header>
+
+    <nav id="mobileMenu"
+         aria-label="Mobile navigation"
+         inert>
+
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="strengths.html">Strengths</a>
+        <a href="journey.html">My Journey</a>
+        <a href="index.html#contact">Contact</a>
+
     </nav>
-    <div class="nav-status">
-     <span class="status-dot">
-     </span>
-     ONLINE
-    </div>
-   </div>
-  </header>
-  <!-- Mobile navigation -->
-  <header id="mobileHeader">
-   <a class="mobile-brand" href="index.html#home">
-    <span>
-     &gt;_
-    </span>
-    ARYAN.K
-   </a>
-   <button aria-controls="mobileMenu" aria-expanded="false" aria-label="Open navigation" id="hamburger" type="button">
-    <span>
-    </span>
-    <span>
-    </span>
-    <span>
-    </span>
-   </button>
-  </header>
-  <nav aria-label="Mobile navigation" id="mobileMenu" inert="">
-   <a href="index.html#home">
-    Home
-   </a>
-   <a href="index.html#about">
-    About
-   </a>
-   <a href="projects.html">
-    Projects
-   </a>
-   <a href="index.html#skills">
-    Skills
-   </a>
-   <a href="strengths.html">
-    Strengths
-   </a>
-   <a href="journey.html">
-    My Journey
-   </a>
-   <a href="index.html#contact">
-    Contact
-   </a>
-  </nav>
-  <main id="mainContent">
-   <section class="hero subpage-hero" id="pageTop">
-    <div aria-hidden="true" class="hero-scanline">
-    </div>
-    <div class="hero-text">
-     <p class="hero-intro">
-      04 / PERSONAL JOURNAL
-     </p>
-     <h1>
-      More than a résumé
-     </h1>
-     <p class="hero-description">
-      A space for the experiences, lessons and questions behind my professional journey.
-     </p>
-     <div class="hero-actions">
-      <a class="secondary-button" href="index.html#home">
-       ← Home
-      </a>
-      <button aria-pressed="false" class="terminal-button" id="terminalModeButton" type="button">
-       &gt;_ Terminal Mode
-      </button>
-     </div>
-    </div>
-   </section>
-   <section class="about reveal" id="story">
-    <p class="section-kicker">
-     01 / MY STORY
-    </p>
-    <h2>
-     Every experience teaches something.
-    </h2>
-    <div class="story-layout">
-     <div class="about-photo">
-      <div class="about-photo-frame">
-       <img alt="Aryan Kapoor" src="images/professional.png"/>
-       <div class="photo-corner photo-corner-one">
-       </div>
-       <div class="photo-corner photo-corner-two">
-       </div>
-      </div>
-      <p class="about-photo-label">
-       Aryan Kapoor / Personal journal
-      </p>
-     </div>
-     <article class="story-copy">
-      <p class="draft-label">
-       Personal essay · Draft for my review
-      </p>
-      <h3>
-       Learning to connect the dots
-      </h3>
-      <p>
-       My journey so far has taken me through computer science, customer-facing roles, event operations and data analytics. Each of these experiences has introduced me to a different kind of problem and a different way of looking at it.
-      </p>
-      <p>
-       Studying technology has helped me understand how systems work. Working with people has shown me how important it is to explain ideas clearly, listen carefully and adapt when things change. Today, I am exploring how to bring those two sides together through data and practical technology projects.
-      </p>
-      <p>
-       This website is a place to document that process: what I learn, what I build and how I develop as a person and a professional.
-      </p>
-      <!-- Replace this starter essay with your own words, memories and reflections before publishing. -->
-     </article>
-    </div>
-   </section>
-   <section class="focus-section reveal" id="milestones">
-    <p class="section-kicker">
-     02 / MILESTONES
-    </p>
-    <h2>
-     Chapters of my journey
-    </h2>
-    <div class="journey-timeline">
-     <article>
-      <span>
-       01 / Education
-      </span>
-      <h3>
-       Computer Science
-      </h3>
-      <p>
-       Exploring programming, databases, web development and computational thinking through my studies at Dalhousie.
-      </p>
-     </article>
-     <article>
-      <span>
-       02 / Professional growth
-      </span>
-      <h3>
-       Working with people
-      </h3>
-      <p>
-       Developing communication and leadership through customer-facing roles and event coordination.
-      </p>
-     </article>
-     <article>
-      <span>
-       03 / Current learning
-      </span>
-      <h3>
-       Data Analytics
-      </h3>
-      <p>
-       Building practical skills in Python, SQL, data analysis and visualization through my studies at NSCC.
-      </p>
-     </article>
-     <article>
-      <span>
-       04 / Looking ahead
-      </span>
-      <h3>
-       Building and reflecting
-      </h3>
-      <p>
-       Continuing to develop projects, learn new tools and document what I discover along the way.
-      </p>
-     </article>
-    </div>
-   </section>
-   <section class="featured reveal" id="journal">
-    <p class="section-kicker">
-     03 / JOURNAL
-    </p>
-    <h2>
-     Notes from the journey
-    </h2>
-    <p class="section-intro">
-     Short reflections on technology, learning and professional development. These starter topics are ready to replace with my own writing.
-    </p>
-    <div class="journal-grid">
-     <article class="journal-entry">
-      <p class="project-category">
-       LEARNING · DRAFT
-      </p>
-      <h3>
-       What building my first portfolio taught me
-      </h3>
-      <p>
-       From a simple HTML page to a responsive website, my coursework has introduced me to layout, accessibility and the role of JavaScript in making a page interactive.
-      </p>
-      <details>
-       <summary>
-        Read draft
-       </summary>
-       <p>
-        Building this portfolio gave me an opportunity to practise CSS Grid, Flexbox, responsive navigation and animations. Peer feedback also provided ideas for making the content easier to explore.
-       </p>
-       <p>
-        My next goal is to make the portfolio a place for documenting projects and personal reflections, rather than treating it as a one-time assignment.
-       </p>
-      </details>
-     </article>
-     <article class="journal-entry">
-      <p class="project-category">
-       DATA · DRAFT
-      </p>
-      <h3>
-       Finding a story in a dataset
-      </h3>
-      <p>
-       My Python coursework involved exploring a Spotify CSV file and making its information easier to search and filter.
-      </p>
-      <details>
-       <summary>
-        Read draft
-       </summary>
-       <p>
-        The project involved building a menu, processing records and testing results. It is an example of how programming can make everyday information more useful.
-       </p>
-       <p>
-        As I continue studying data analytics, I want to learn more about asking good questions and communicating the results clearly.
-       </p>
-      </details>
-     </article>
-     <article class="journal-entry">
-      <p class="project-category">
-       GROWTH · WRITING TOPIC
-      </p>
-      <h3>
-       Lessons from working with people
-      </h3>
-      <p>
-       A future article about teamwork, responsibility and communication in professional environments.
-      </p>
-      <a class="project-link" href="strengths.html">
-       Explore my professional strengths →
-      </a>
-     </article>
-    </div>
-   </section>
-   <section class="contact reveal">
-    <h2>
-     Still learning. Still building.
-    </h2>
-    <p>
-     Explore the projects that form part of this journey.
-    </p>
-    <a class="linkedin-button" href="projects.html">
-     View my projects →
-    </a>
-   </section>
-  </main>
-  <!-- Secondary menu (different from main navigation) -->
-  <footer class="site-footer">
-   <h3>
-    ARYAN KAPOOR
-   </h3>
-   <p>
-    Data Analytics • Computer Science • Digital Solutions
-   </p>
-   <nav aria-label="Secondary navigation" class="footer-links">
-    <a href="https://www.linkedin.com/in/aryan-kapoor-ak2004/" rel="noopener noreferrer" target="_blank">
-     LinkedIn ↗
-    </a>
-    <a href="https://github.com/aryank200405" rel="noopener noreferrer" target="_blank">
-     GitHub ↗
-    </a>
-    <a download="Aryan-Kapoor-Resume.pdf" href="resume.pdf">
-     Download Résumé ↓
-    </a>
-    <a href="#mainContent">
-     Back to Top ↑
-    </a>
-    <a href="journey.html">
-     Personal journal ↗
-    </a>
-   </nav>
-   <p class="copyright">
-    © 2026 Aryan Kapoor
-   </p>
-  </footer>
-  <!-- Practical 8: independent CSS animation -->
-  <!-- Accessible certificate lightbox -->
-  <script src="main.js">
-  </script>
- </body>
+
+    <main id="mainContent">
+
+        <!-- PERSONAL HERO -->
+
+        <section class="hero subpage-hero journey-hero"
+                 id="pageTop">
+
+            <div class="hero-scanline" aria-hidden="true"></div>
+
+            <div class="hero-text">
+
+                <p class="hero-intro">
+                    THE STORY BEHIND THE PORTFOLIO
+                </p>
+
+                <h1>An Unconventional Journey.</h1>
+
+                <p class="hero-description">
+                    From the cricket fields of Kuwait to the
+                    world of data, business and endless
+                    possibilities.
+                </p>
+
+                <p class="journey-byline">
+                    ARYAN KAPOOR / A PERSONAL STORY
+                </p>
+
+                <div class="hero-actions">
+
+                    <a class="primary-button" href="#story">
+                        Read My Story ↓
+                    </a>
+
+                    <a class="secondary-button" href="#journal">
+                        Personal Journal
+                    </a>
+
+                    <button class="terminal-button"
+                            id="terminalModeButton"
+                            type="button"
+                            aria-pressed="false">
+
+                        &gt;_ Terminal Mode
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION -->
+
+        <section class="about reveal" id="story">
+
+            <p class="section-kicker">
+                01 / INTRODUCTION
+            </p>
+
+            <h2>Becoming, not just being.</h2>
+
+            <div class="story-layout">
+
+                <div class="about-photo">
+
+                    <div class="about-photo-frame">
+
+                        <img src="images/professional.png"
+                             alt="Portrait of Aryan Kapoor">
+
+                        <div class="photo-corner photo-corner-one"></div>
+
+                        <div class="photo-corner photo-corner-two"></div>
+
+                    </div>
+
+                    <p class="about-photo-label">
+                        Aryan Kapoor / Personal Journal
+                    </p>
+
+                </div>
+
+                <article class="story-copy">
+
+                    <p class="journey-eyebrow">
+                        INDIAN ROOTS / KUWAIT UPBRINGING /
+                        CANADIAN CHAPTER
+                    </p>
+
+                    <h3>More than a résumé.</h3>
+
+                    <p>
+                        My story has taken me from competitive
+                        sports in Kuwait to studying technology
+                        and working with people in Canada.
+                        Every experience, whether on the field,
+                        in a classroom or at work, has taught
+                        me something about the person I want
+                        to become.
+                    </p>
+
+                    <p>
+                        I believe that making mistakes is an
+                        important part of growth. What matters
+                        is what we learn from them and how we
+                        choose to move forward.
+                    </p>
+
+                    <p>
+                        This is a space for the experiences,
+                        ambitions and ideas that shape my life
+                        beyond my professional profile.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PERSONAL CHAPTERS -->
+
+        <section class="featured reveal" id="chapters">
+
+            <p class="section-kicker">
+                02 / THE SIX CHAPTERS
+            </p>
+
+            <h2>The Story So Far</h2>
+
+            <p class="section-intro">
+                Explore each chapter to discover the
+                experiences behind my journey.
+            </p>
+
+            <nav class="journey-chapter-nav"
+                 aria-label="Story chapters">
+
+                <a href="#chapter-01">01 / Kuwait</a>
+                <a href="#chapter-02">02 / Sports</a>
+                <a href="#chapter-03">03 / Canada</a>
+                <a href="#chapter-04">04 / Career</a>
+                <a href="#chapter-05">05 / Ambitions</a>
+                <a href="#chapter-06">06 / Beyond Work</a>
+
+            </nav>
+
+            <div class="journey-chapter-grid">
+
+
+                <!-- CHAPTER 1 -->
+
+                <article class="journey-chapter" id="chapter-01">
+
+                    <div class="journey-chapter-art" aria-hidden="true">
+                        <span>KWT / HOME</span>
+                        <strong>01</strong>
+                        <i></i>
+                    </div>
+
+                    <div class="journey-chapter-body">
+
+                        <p class="journey-eyebrow">
+                            CHAPTER 01 / GROWING UP IN KUWAIT
+                        </p>
+
+                        <h3>Where It All Began</h3>
+
+                        <p class="journey-lead">
+                            Kuwait was home long before I knew
+                            what my future might look like.
+                        </p>
+
+                        <details open>
+
+                            <summary>Explore Chapter 01</summary>
+
+                            <p>
+                                I was born and raised in Kuwait,
+                                where my parents had moved and
+                                where I completed my schooling,
+                                including high school.
+                            </p>
+
+                            <p>
+                                My roots are in India, but the
+                                Middle East is where I spent my
+                                childhood. I grew up surrounded
+                                by family, friendships and a
+                                culture that shaped how I see
+                                the world.
+                            </p>
+
+                            <p>
+                                Computer science was part of my
+                                education, but my interests were
+                                never confined to a classroom.
+                                I was outgoing, enjoyed meeting
+                                people and spent much of my time
+                                playing sports.
+                            </p>
+
+                        </details>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CHAPTER 2 -->
+
+                <article class="journey-chapter" id="chapter-02">
+
+                    <div class="journey-chapter-art" aria-hidden="true">
+                        <span>XI / SPORT</span>
+                        <strong>02</strong>
+                        <i></i>
+                    </div>
+
+                    <div class="journey-chapter-body">
+
+                        <p class="journey-eyebrow">
+                            CHAPTER 02 / SPORTS &amp; LEADERSHIP
+                        </p>
+
+                        <h3>Beyond the Boundary</h3>
+
+                        <p class="journey-lead">
+                            My first lessons in leadership
+                            happened on a cricket field.
+                        </p>
+
+                        <details>
+
+                            <summary>Explore Chapter 02</summary>
+
+                            <p>
+                                I had the opportunity to represent
+                                Kuwait in Under-19 cricket, play
+                                cricket and football for my school
+                                at the Under-17 and Under-19 levels,
+                                and captain Under-19 cricket teams
+                                at several clubs.
+                            </p>
+
+                            <p>
+                                Captaincy taught me that leadership
+                                means bringing different personalities
+                                together, taking responsibility and
+                                making decisions under pressure.
+                            </p>
+
+                            <p>
+                                Those lessons have stayed with me
+                                well beyond the boundary of a
+                                cricket ground.
+                            </p>
+
+                        </details>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CHAPTER 3 -->
+
+                <article class="journey-chapter" id="chapter-03">
+
+                    <div class="journey-chapter-art" aria-hidden="true">
+                        <span>CAN / CHANGE</span>
+                        <strong>03</strong>
+                        <i></i>
+                    </div>
+
+                    <div class="journey-chapter-body">
+
+                        <p class="journey-eyebrow">
+                            CHAPTER 03 / A NEW BEGINNING
+                        </p>
+
+                        <h3>Beyond the Familiar</h3>
+
+                        <p class="journey-lead">
+                            Independence was a change, not
+                            something I saw as a hardship.
+                        </p>
+
+                        <details>
+
+                            <summary>Explore Chapter 03</summary>
+
+                            <p>
+                                I chose Canada for its quality of
+                                education, encouraged by family
+                                and seniors who were already here.
+                            </p>
+
+                            <p>
+                                The transition brought a few
+                                surprises. From Kuwait's scorching
+                                summers to Canadian winters, and
+                                from familiar price tags to
+                                discovering sales tax at the
+                                checkout, there was a lot to
+                                get used to.
+                            </p>
+
+                            <p>
+                                As the youngest in an Indian family,
+                                I was used to being looked after by
+                                my parents and guided by my elder
+                                sister.
+                            </p>
+
+                            <p>
+                                Moving to Canada gave me the
+                                freedom to make my own decisions,
+                                take ownership of my mistakes
+                                and learn from them.
+                            </p>
+
+                            <p>
+                                I began pursuing a bachelor's
+                                degree in Computer Science at
+                                Dalhousie University, completing
+                                much of the program without
+                                finishing the degree.
+                            </p>
+
+                            <p>
+                                Today, I am continuing my
+                                educational journey in Data
+                                Analytics at NSCC.
+                            </p>
+
+                        </details>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CHAPTER 4 -->
+
+                <article class="journey-chapter" id="chapter-04">
+
+                    <div class="journey-chapter-art" aria-hidden="true">
+                        <span>WORK / PEOPLE</span>
+                        <strong>04</strong>
+                        <i></i>
+                    </div>
+
+                    <div class="journey-chapter-body">
+
+                        <p class="journey-eyebrow">
+                            CHAPTER 04 / PROFESSIONAL EXPERIENCES
+                        </p>
+
+                        <h3>An Education Beyond the Classroom</h3>
+
+                        <p class="journey-lead">
+                            Every job has taught me something
+                            different about people and
+                            responsibility.
+                        </p>
+
+                        <details>
+
+                            <summary>Explore Chapter 04</summary>
+
+                            <p>
+                                My professional journey in Canada
+                                began as a cashier at Scotiabank
+                                Centre, where I gained experience
+                                in customer service and working
+                                in a fast-paced environment.
+                            </p>
+
+                            <p>
+                                I later became a Site Manager at
+                                Spatz Theatre. Coordinating
+                                front-of-house staff and ushers,
+                                communicating with clients and
+                                planning event operations gave
+                                me a new way to apply my
+                                leadership skills.
+                            </p>
+
+                            <p>
+                                At Neo Financial, I learned that
+                                effective sales involves more than
+                                selling a product. It requires
+                                understanding customers and
+                                identifying solutions that suit
+                                their needs.
+                            </p>
+
+                            <p>
+                                Today, as a Sales Representative
+                                and Business Client Expert at
+                                TELUS, I work with individual
+                                and business clients across
+                                mobility, connectivity and home
+                                security solutions.
+                            </p>
+
+                            <p>
+                                I don't see these experiences as
+                                disconnected jobs. I see them
+                                as chapters of an ongoing education.
+                            </p>
+
+                        </details>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CHAPTER 5 -->
+
+                <article class="journey-chapter" id="chapter-05">
+
+                    <div class="journey-chapter-art" aria-hidden="true">
+                        <span>SQL / FUTURE</span>
+                        <strong>05</strong>
+                        <i></i>
+                    </div>
+
+                    <div class="journey-chapter-body">
+
+                        <p class="journey-eyebrow">
+                            CHAPTER 05 / TECHNOLOGY &amp; AMBITION
+                        </p>
+
+                        <h3>Where Curiosity Meets Ambition</h3>
+
+                        <p class="journey-lead">
+                            I want to work with data that leads
+                            to meaningful decisions.
+                        </p>
+
+                        <details>
+
+                            <summary>Explore Chapter 05</summary>
+
+                            <p>
+                                What fascinates me most about
+                                technology is not necessarily
+                                the technology itself, but what
+                                we can achieve with it.
+                            </p>
+
+                            <p>
+                                I enjoy discovering patterns,
+                                developing strategies and turning
+                                information into practical solutions.
+                            </p>
+
+                            <p>
+                                SQL is one of my favourite tools.
+                                Python, which I began learning
+                                about three years ago, has also
+                                become an important part of my
+                                technical development.
+                            </p>
+
+                            <p>
+                                My ambition is to become a
+                                Business Analyst, working at
+                                the intersection of data,
+                                technology and business strategy.
+                                Eventually, I aspire to build
+                                a business of my own.
+                            </p>
+
+                            <p>
+                                I enjoy communicating and
+                                persuading, but I also prefer to
+                                take my time before making
+                                decisions, evaluating alternatives
+                                rather than rushing.
+                            </p>
+
+                            <p>
+                                I want to create a life that
+                                is not limited to a conventional
+                                path, with the freedom to shape
+                                my own direction.
+                            </p>
+
+                        </details>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CHAPTER 6 -->
+
+                <article class="journey-chapter" id="chapter-06">
+
+                    <div class="journey-chapter-art" aria-hidden="true">
+                        <span>LIFE / EXPLORE</span>
+                        <strong>06</strong>
+                        <i></i>
+                    </div>
+
+                    <div class="journey-chapter-body">
+
+                        <p class="journey-eyebrow">
+                            CHAPTER 06 / LIFE BEYOND WORK
+                        </p>
+
+                        <h3>Collecting Experiences</h3>
+
+                        <p class="journey-lead">
+                            I want to collect experiences,
+                            not just achievements.
+                        </p>
+
+                        <details>
+
+                            <summary>Explore Chapter 06</summary>
+
+                            <p>
+                                As much as I enjoy technology
+                                and professional development,
+                                I believe life extends far
+                                beyond work and education.
+                            </p>
+
+                            <p>
+                                Sports continue to be an
+                                important part of my life.
+                                I enjoy swimming, staying
+                                physically active and reconnecting
+                                with the competitive spirit
+                                that shaped my childhood.
+                            </p>
+
+                            <p>
+                                I also enjoy travelling,
+                                discovering new countries,
+                                going glamping and taking
+                                occasional staycations with
+                                the people closest to me.
+                            </p>
+
+                            <p>
+                                Ultimately, I want to balance
+                                ambition with adventure,
+                                professional growth with
+                                personal experiences, and
+                                achievement with curiosity.
+                            </p>
+
+                            <p>
+                                There is still so much to learn
+                                and explore, and that is what
+                                makes the next chapter exciting.
+                            </p>
+
+                        </details>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- JOURNEY TIMELINE -->
+
+        <section class="focus-section reveal" id="milestones">
+
+            <p class="section-kicker">
+                03 / MILESTONES
+            </p>
+
+            <h2>Connecting the Dots</h2>
+
+            <div class="journey-timeline">
+
+                <article class="reveal">
+                    <span>01 / MY FOUNDATIONS</span>
+                    <h3>Growing Up in Kuwait</h3>
+                    <p>
+                        School, family, computer science
+                        and discovering my interests.
+                    </p>
+                </article>
+
+                <article class="reveal">
+                    <span>02 / LEADERSHIP</span>
+                    <h3>Competitive Sports</h3>
+                    <p>
+                        Under-19 national cricket, school
+                        sports and club captaincy.
+                    </p>
+                </article>
+
+                <article class="reveal">
+                    <span>03 / INDEPENDENCE</span>
+                    <h3>Moving to Canada</h3>
+                    <p>
+                        Dalhousie University, new experiences
+                        and independent living.
+                    </p>
+                </article>
+
+                <article class="reveal">
+                    <span>04 / FIRST PROFESSIONAL EXPERIENCES</span>
+                    <h3>Scotiabank Centre</h3>
+                    <p>
+                        Customer service, workplace
+                        responsibility and communication.
+                    </p>
+                </article>
+
+                <article class="reveal">
+                    <span>05 / OPERATIONS</span>
+                    <h3>Spatz Theatre</h3>
+                    <p>
+                        Event management, team coordination
+                        and client relationships.
+                    </p>
+                </article>
+
+                <article class="reveal">
+                    <span>06 / FINANCIAL SERVICES</span>
+                    <h3>Neo Financial</h3>
+                    <p>
+                        Sales, customer needs and
+                        tailored financial solutions.
+                    </p>
+                </article>
+
+                <article class="reveal">
+                    <span>07 / CURRENT CHAPTER</span>
+                    <h3>TELUS &amp; NSCC</h3>
+                    <p>
+                        Business clients, technology,
+                        data analytics and continued growth.
+                    </p>
+                </article>
+
+                <article class="reveal">
+                    <span>08 / THE FUTURE</span>
+                    <h3>Looking Ahead</h3>
+                    <p>
+                        Business analysis, entrepreneurship
+                        and exploring new possibilities.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PERSONAL PHILOSOPHY -->
+
+        <section class="about reveal" id="philosophy">
+
+            <p class="section-kicker">
+                04 / PERSONAL PHILOSOPHY
+            </p>
+
+            <h2>Communicate Your Own Value.</h2>
+
+            <div class="journey-quote">
+
+                <blockquote>
+                    “If you can communicate the value of
+                    a product, you can also learn to
+                    communicate your own value.”
+                </blockquote>
+
+                <p>
+                    Advice from a senior that stayed with
+                    me, expressed in my own words.
+                </p>
+
+            </div>
+
+            <p class="section-intro">
+                Sales has taught me the importance of
+                understanding people and communicating
+                value. I also believe that good decisions
+                take reflection, and that mistakes are
+                opportunities to learn.
+            </p>
+
+        </section>
+
+
+        <!-- FUTURE AMBITIONS -->
+
+        <section class="focus-section reveal" id="nextChapter">
+
+            <p class="section-kicker">
+                05 / LOOKING AHEAD
+            </p>
+
+            <h2>Things I Want to Make Happen</h2>
+
+            <div class="focus-container">
+
+                <article class="focus-card">
+
+                    <div class="focus-icon">01</div>
+
+                    <h3>Business Analysis</h3>
+
+                    <p>
+                        Build a career connecting data,
+                        technology and business strategy.
+                    </p>
+
+                </article>
+
+                <article class="focus-card">
+
+                    <div class="focus-icon">02</div>
+
+                    <h3>Entrepreneurship</h3>
+
+                    <p>
+                        Develop a business of my own and
+                        create solutions that matter.
+                    </p>
+
+                </article>
+
+                <article class="focus-card">
+
+                    <div class="focus-icon">03</div>
+
+                    <h3>Adventure</h3>
+
+                    <p>
+                        Explore more countries, stay active
+                        and make time for meaningful
+                        experiences.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PERSONAL BLOG -->
+
+        <section class="featured reveal" id="journal">
+
+            <p class="section-kicker">
+                06 / PERSONAL JOURNAL
+            </p>
+
+            <h2>Notes Along the Way</h2>
+
+            <p class="section-intro">
+                A collection of reflections on the things
+                I am learning, building and discovering.
+            </p>
+
+            <div class="journal-grid">
+
+                <article class="journal-entry">
+
+                    <p class="project-category">
+                        GROWTH / REFLECTION
+                    </p>
+
+                    <h3>Making Mistakes Is Part of Learning</h3>
+
+                    <p>
+                        Moving away from home gave me the
+                        chance to make my own decisions.
+                    </p>
+
+                    <details>
+
+                        <summary>Read Reflection</summary>
+
+                        <p>
+                            Being independent means taking
+                            responsibility for the decisions
+                            I make.
+                        </p>
+
+                        <p>
+                            I prefer to think through my
+                            options, but I also know that
+                            mistakes are unavoidable.
+                        </p>
+
+                        <p>
+                            I want to use them as lessons
+                            rather than let them define me.
+                        </p>
+
+                    </details>
+
+                </article>
+
+                <article class="journal-entry">
+
+                    <p class="project-category">
+                        DATA / LEARNING
+                    </p>
+
+                    <h3>Why Data Interests Me</h3>
+
+                    <p>
+                        Data is useful when it helps us
+                        understand a problem and decide
+                        what to do.
+                    </p>
+
+                    <details>
+
+                        <summary>Read Reflection</summary>
+
+                        <p>
+                            Learning SQL and Python has given
+                            me ways to explore information.
+                        </p>
+
+                        <p>
+                            What interests me most is taking
+                            that information further: finding
+                            patterns, creating strategies and
+                            developing solutions that can
+                            influence business decisions.
+                        </p>
+
+                    </details>
+
+                </article>
+
+                <article class="journal-entry">
+
+                    <p class="project-category">
+                        SPORT / LEADERSHIP
+                    </p>
+
+                    <h3>Lessons From the Cricket Field</h3>
+
+                    <p>
+                        Captaincy introduced me to
+                        responsibility long before my
+                        professional career began.
+                    </p>
+
+                    <details>
+
+                        <summary>Read Reflection</summary>
+
+                        <p>
+                            Working toward a shared goal
+                            with different personalities is
+                            a lesson I have carried from
+                            cricket to event management
+                            and sales.
+                        </p>
+
+                        <p>
+                            I have learned that understanding
+                            the people around me is as
+                            important as understanding the task.
+                        </p>
+
+                    </details>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CLOSING SECTION -->
+
+        <section class="contact reveal">
+
+            <h2>The Next Chapter Is Still Being Written.</h2>
+
+            <p>
+                Still learning, still building and
+                still exploring.
+            </p>
+
+            <div class="contact-actions">
+
+                <a class="linkedin-button" href="projects.html">
+                    Explore My Projects →
+                </a>
+
+                <a class="contact-link" href="strengths.html">
+                    Professional Strengths →
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- SECONDARY NAVIGATION -->
+
+    <footer class="site-footer">
+
+        <h3>ARYAN KAPOOR</h3>
+
+        <p>
+            Data Analytics • Computer Science • Digital Solutions
+        </p>
+
+        <nav class="footer-links"
+             aria-label="Secondary navigation">
+
+            <a href="https://www.linkedin.com/in/aryan-kapoor-ak2004/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                LinkedIn ↗
+
+            </a>
+
+            <a href="https://github.com/aryank200405"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                GitHub ↗
+
+            </a>
+
+            <a href="resume.pdf"
+               download="Aryan-Kapoor-Resume.pdf">
+
+                Download Résumé ↓
+
+            </a>
+
+            <a href="#mainContent">Back to Top ↑</a>
+
+            <a href="#journal">Personal Journal ↗</a>
+
+        </nav>
+
+        <p class="copyright">
+            © 2026 Aryan Kapoor
+        </p>
+
+    </footer>
+
+    <script src="main.js"></script>
+
+</body>
 </html>
