@@ -1,735 +1,714 @@
-document.addEventListener(
-    "DOMContentLoaded",
-    function () {
+
+// WEBD1000 Final Project
+// Multi-page interactive portfolio
+
+document.addEventListener('DOMContentLoaded', function () {
+
+    const reducedMotion = window.matchMedia(
+        '(prefers-reduced-motion: reduce)'
+    );
 
 
-        /* ================================================= */
-        /* MOBILE MENU */
-        /* ================================================= */
+    /* ========================================= */
+    /* MOBILE NAVIGATION */
+    /* ========================================= */
 
-        const hamburger =
-            document.getElementById(
-                "hamburger"
-            );
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
 
+    function setMenu(open) {
 
-        const mobileMenu =
-            document.getElementById(
-                "mobileMenu"
-            );
+        hamburger.classList.toggle('open', open);
+        mobileMenu.classList.toggle('open', open);
 
+        hamburger.setAttribute('aria-expanded', String(open));
 
-        let menuOpen = false;
-
-
-        if (
-            hamburger &&
-            mobileMenu
-        ) {
-
-            hamburger.addEventListener(
-                "click",
-                function () {
-
-                    menuOpen =
-                        !menuOpen;
-
-
-                    if (menuOpen) {
-
-                        mobileMenu.style.maxHeight =
-                            "500px";
-
-
-                        mobileMenu.style.opacity =
-                            "1";
-
-
-                        hamburger.classList.add(
-                            "open"
-                        );
-
-                    } else {
-
-                        closeMobileMenu();
-
-                    }
-
-                }
-            );
-
-
-            const mobileLinks =
-                document.querySelectorAll(
-                    "#mobileMenu a"
-                );
-
-
-            mobileLinks.forEach(
-                function (link) {
-
-                    link.addEventListener(
-                        "click",
-                        closeMobileMenu
-                    );
-
-                }
-            );
-
-        }
-
-
-        function closeMobileMenu() {
-
-            if (
-                !mobileMenu ||
-                !hamburger
-            ) {
-                return;
-            }
-
-
-            mobileMenu.style.maxHeight =
-                "0px";
-
-
-            mobileMenu.style.opacity =
-                "0";
-
-
-            hamburger.classList.remove(
-                "open"
-            );
-
-
-            menuOpen = false;
-
-        }
-
-
-
-        /* ================================================= */
-        /* SCROLL PROGRESS */
-        /* ================================================= */
-
-        const scrollProgress =
-            document.getElementById(
-                "scrollProgress"
-            );
-
-
-        function updateScrollProgress() {
-
-            if (!scrollProgress) {
-                return;
-            }
-
-
-            const scrollTop =
-                window.scrollY;
-
-
-            const maxScroll =
-                document.documentElement.scrollHeight -
-                window.innerHeight;
-
-
-            const percentage =
-                maxScroll > 0
-                    ? (
-                        scrollTop /
-                        maxScroll
-                    ) * 100
-                    : 0;
-
-
-            scrollProgress.style.width =
-                percentage + "%";
-
-        }
-
-
-        window.addEventListener(
-            "scroll",
-            updateScrollProgress
+        hamburger.setAttribute(
+            'aria-label',
+            open ? 'Close navigation' : 'Open navigation'
         );
 
-
-        updateScrollProgress();
-
-
-
-        /* ================================================= */
-        /* PRACTICAL 8 DATA PACKET */
-        /* ================================================= */
-
-        const easterEggTrigger =
-            document.getElementById(
-                "easterEggTrigger"
-            );
-
-
-        const dataPacket =
-            document.getElementById(
-                "dataPacket"
-            );
-
-
-        function startPacketAnimation() {
-
-            if (!dataPacket) {
-                return;
-            }
-
-
-            dataPacket.classList.remove(
-                "animate-packet"
-            );
-
-
-            void dataPacket.offsetWidth;
-
-
-            dataPacket.classList.add(
-                "animate-packet"
-            );
-
-        }
-
-
-        if (
-            easterEggTrigger &&
-            dataPacket
-        ) {
-
-            easterEggTrigger.addEventListener(
-                "click",
-                startPacketAnimation
-            );
-
-
-            easterEggTrigger.addEventListener(
-                "keydown",
-                function (event) {
-
-                    if (
-                        event.key ===
-                        "Enter" ||
-                        event.key ===
-                        " "
-                    ) {
-
-                        event.preventDefault();
-
-
-                        startPacketAnimation();
-
-                    }
-
-                }
-            );
-
-        }
-
-
-
-        /* ================================================= */
-        /* TERMINAL TYPING */
-        /* ================================================= */
-
-        const terminalText =
-            document.getElementById(
-                "terminalText"
-            );
-
-
-        const terminalMessage =
-`> whoami
-Aryan Kapoor
-
-> field
-Data Analytics
-
-> background
-Computer Science
-
-> status
-Building practical digital solutions...
-
-> system
-READY_`;
-
-
-        let terminalIndex = 0;
-
-
-        function typeTerminal() {
-
-            if (!terminalText) {
-                return;
-            }
-
-
-            if (
-                terminalIndex <
-                terminalMessage.length
-            ) {
-
-                terminalText.textContent +=
-                    terminalMessage.charAt(
-                        terminalIndex
-                    );
-
-
-                terminalIndex++;
-
-
-                setTimeout(
-                    typeTerminal,
-                    28
-                );
-
-            }
-
-        }
-
-
-        setTimeout(
-            typeTerminal,
-            500
-        );
-
-
-
-        /* ================================================= */
-        /* TERMINAL MODE */
-        /* ================================================= */
-
-        const terminalModeButton =
-            document.getElementById(
-                "terminalModeButton"
-            );
-
-
-        if (terminalModeButton) {
-
-            terminalModeButton.addEventListener(
-                "click",
-                function () {
-
-                    document.body.classList.toggle(
-                        "terminal-mode"
-                    );
-
-
-                    if (
-                        document.body.classList.contains(
-                            "terminal-mode"
-                        )
-                    ) {
-
-                        terminalModeButton.textContent =
-                            ">_ Exit Terminal";
-
-                    } else {
-
-                        terminalModeButton.textContent =
-                            ">_ Terminal Mode";
-
-                    }
-
-                }
-            );
-
-        }
-
-
-
-        /* ================================================= */
-        /* CURSOR GLOW */
-        /* ================================================= */
-
-        const cursorGlow =
-            document.getElementById(
-                "cursorGlow"
-            );
-
-
-        if (cursorGlow) {
-
-            document.addEventListener(
-                "mousemove",
-                function (event) {
-
-                    cursorGlow.style.left =
-                        event.clientX +
-                        "px";
-
-
-                    cursorGlow.style.top =
-                        event.clientY +
-                        "px";
-
-
-                    cursorGlow.style.opacity =
-                        "1";
-
-                }
-            );
-
-
-            document.addEventListener(
-                "mouseleave",
-                function () {
-
-                    cursorGlow.style.opacity =
-                        "0";
-
-                }
-            );
-
-        }
-
-
-
-        /* ================================================= */
-        /* SCROLL REVEAL */
-        /* ================================================= */
-
-        const revealElements =
-            document.querySelectorAll(
-                ".reveal"
-            );
-
-
-        const revealObserver =
-            new IntersectionObserver(
-
-                function (entries) {
-
-                    entries.forEach(
-                        function (entry) {
-
-                            if (
-                                entry.isIntersecting
-                            ) {
-
-                                entry.target.classList.add(
-                                    "reveal-visible"
-                                );
-
-                            }
-
-                        }
-                    );
-
-                },
-
-                {
-                    threshold: 0.12
-                }
-
-            );
-
-
-        revealElements.forEach(
-            function (element) {
-
-                revealObserver.observe(
-                    element
-                );
-
-            }
-        );
-
-
-
-        /* ================================================= */
-        /* ACTIVE NAVIGATION */
-        /* ================================================= */
-
-        const sections =
-            document.querySelectorAll(
-                "section[id]"
-            );
-
-
-        const desktopLinks =
-            document.querySelectorAll(
-                "#desktopMenu nav a"
-            );
-
-
-        const sectionObserver =
-            new IntersectionObserver(
-
-                function (entries) {
-
-                    entries.forEach(
-                        function (entry) {
-
-                            if (
-                                entry.isIntersecting
-                            ) {
-
-                                const id =
-                                    entry.target.id;
-
-
-                                desktopLinks.forEach(
-                                    function (link) {
-
-                                        link.classList.remove(
-                                            "active"
-                                        );
-
-
-                                        if (
-                                            link.getAttribute(
-                                                "href"
-                                            ) ===
-                                            "#" + id
-                                        ) {
-
-                                            link.classList.add(
-                                                "active"
-                                            );
-
-                                        }
-
-                                    }
-                                );
-
-                            }
-
-                        }
-                    );
-
-                },
-
-                {
-                    threshold: 0.45
-                }
-
-            );
-
-
-        sections.forEach(
-            function (section) {
-
-                sectionObserver.observe(
-                    section
-                );
-
-            }
-        );
-
-
-
-        /* ================================================= */
-        /* CERTIFICATE POPUP */
-        /* ================================================= */
-
-        const certificateCards =
-            document.querySelectorAll(
-                ".certification-card"
-            );
-
-
-        const certificateModal =
-            document.getElementById(
-                "certificateModal"
-            );
-
-
-        const modalOverlay =
-            document.querySelector(
-                ".certificate-modal-overlay"
-            );
-
-
-        const closeModalButton =
-            document.getElementById(
-                "closeCertificateModal"
-            );
-
-
-        const modalImage =
-            document.getElementById(
-                "certificateModalImage"
-            );
-
-
-        const modalTitle =
-            document.getElementById(
-                "certificateModalTitle"
-            );
-
-
-        const certificateMissing =
-            document.getElementById(
-                "certificateMissing"
-            );
-
-
-        function openCertificateModal(
-            imagePath,
-            title
-        ) {
-
-            if (!certificateModal) {
-                return;
-            }
-
-
-            modalTitle.textContent =
-                title;
-
-
-            modalImage.classList.remove(
-                "certificate-image-ready"
-            );
-
-
-            modalImage.style.display =
-                "none";
-
-
-            certificateMissing.style.display =
-                "none";
-
-
-            modalImage.onload =
-                function () {
-
-                    modalImage.style.display =
-                        "block";
-
-
-                    void modalImage.offsetWidth;
-
-
-                    modalImage.classList.add(
-                        "certificate-image-ready"
-                    );
-
-                };
-
-
-            modalImage.onerror =
-                function () {
-
-                    modalImage.style.display =
-                        "none";
-
-
-                    certificateMissing.style.display =
-                        "block";
-
-
-                    certificateMissing.textContent =
-                        "Certificate image could not be loaded.";
-
-                };
-
-
-            modalImage.src =
-                imagePath;
-
-
-            certificateModal.classList.add(
-                "open"
-            );
-
-
-            document.body.style.overflow =
-                "hidden";
-
-        }
-
-
-        function closeCertificateModal() {
-
-            if (!certificateModal) {
-                return;
-            }
-
-
-            certificateModal.classList.remove(
-                "open"
-            );
-
-
-            modalImage.classList.remove(
-                "certificate-image-ready"
-            );
-
-
-            document.body.style.overflow =
-                "";
-
-        }
-
-
-        certificateCards.forEach(
-            function (card) {
-
-                card.addEventListener(
-                    "click",
-                    function () {
-
-                        openCertificateModal(
-                            card.dataset.certificate,
-                            card.dataset.title
-                        );
-
-                    }
-                );
-
-            }
-        );
-
-
-        if (closeModalButton) {
-
-            closeModalButton.addEventListener(
-                "click",
-                closeCertificateModal
-            );
-
-        }
-
-
-        if (modalOverlay) {
-
-            modalOverlay.addEventListener(
-                "click",
-                closeCertificateModal
-            );
-
-        }
-
-
-        document.addEventListener(
-            "keydown",
-            function (event) {
-
-                if (
-                    event.key ===
-                    "Escape" &&
-                    certificateModal &&
-                    certificateModal.classList.contains(
-                        "open"
-                    )
-                ) {
-
-                    closeCertificateModal();
-
-                }
-
-            }
-        );
-
+        mobileMenu.inert = !open;
 
     }
-);
+
+    hamburger.addEventListener('click', function () {
+
+        setMenu(
+            hamburger.getAttribute('aria-expanded') !== 'true'
+        );
+
+    });
+
+    mobileMenu.querySelectorAll('a').forEach(function (link) {
+
+        link.addEventListener('click', function () {
+            setMenu(false);
+        });
+
+    });
+
+    document.addEventListener('keydown', function (event) {
+
+        if (
+            event.key === 'Escape' &&
+            hamburger.classList.contains('open')
+        ) {
+            setMenu(false);
+            hamburger.focus();
+        }
+
+    });
+
+    window.matchMedia('(min-width: 600px)')
+        .addEventListener('change', function () {
+            setMenu(false);
+        });
+
+    document.addEventListener('click', function (event) {
+
+        if (
+            hamburger.classList.contains('open') &&
+            !mobileMenu.contains(event.target) &&
+            !hamburger.contains(event.target)
+        ) {
+            setMenu(false);
+        }
+
+    });
+
+
+    /* ========================================= */
+    /* SCROLL PROGRESS AND ACTIVE NAVIGATION */
+    /* ========================================= */
+
+    const progress = document.getElementById('scrollProgress');
+
+    const navLinks = document.querySelectorAll(
+        '#desktopMenu nav a, #mobileMenu a'
+    );
+
+    const page = document.body.dataset.page || 'home';
+
+    const sections = Array.from(
+        document.querySelectorAll('main section[id]')
+    ).filter(function (section) {
+
+        return Array.from(navLinks).some(function (link) {
+
+            return page === 'home' &&
+                link.getAttribute('href') === 'index.html#' + section.id;
+
+        });
+
+    });
+
+    function updateScroll() {
+
+        const max =
+            document.documentElement.scrollHeight -
+            window.innerHeight;
+
+        progress.style.width = (
+            max > 0
+                ? Math.min(100, Math.max(0, window.scrollY / max * 100))
+                : 0
+        ) + '%';
+
+        let active = sections[0];
+
+        sections.forEach(function (section) {
+
+            if (section.getBoundingClientRect().top <= 150) {
+                active = section;
+            }
+
+        });
+
+        if (
+            page === 'home' &&
+            max > 0 &&
+            window.scrollY >= max - 4
+        ) {
+            active = sections[sections.length - 1];
+        }
+
+        navLinks.forEach(function (link) {
+
+            const href = link.getAttribute('href');
+
+            const selected = page === 'home'
+
+                ? href === 'index.html#' + (active ? active.id : 'home')
+
+                : href === page + '.html';
+
+            link.classList.toggle('active', selected);
+
+            if (selected) {
+
+                link.setAttribute(
+                    'aria-current',
+                    page === 'home' ? 'location' : 'page'
+                );
+
+            } else {
+
+                link.removeAttribute('aria-current');
+
+            }
+
+        });
+
+    }
+
+    let scheduled = false;
+
+    window.addEventListener('scroll', function () {
+
+        if (!scheduled) {
+
+            scheduled = true;
+
+            requestAnimationFrame(function () {
+
+                updateScroll();
+                scheduled = false;
+
+            });
+
+        }
+
+    }, { passive: true });
+
+    window.addEventListener('resize', updateScroll);
+
+    updateScroll();
+
+
+    /* ========================================= */
+    /* CSS DATA PACKET EASTER EGG */
+    /* ========================================= */
+
+    const packet = document.getElementById('dataPacket');
+
+    const trigger = document.getElementById('easterEggTrigger');
+
+    if (trigger && packet) {
+
+        trigger.addEventListener('click', function () {
+
+            if (reducedMotion.matches) {
+                return;
+            }
+
+            packet.classList.remove('animate-packet');
+
+            void packet.offsetWidth;
+
+            packet.classList.add('animate-packet');
+
+        });
+
+        packet.addEventListener('animationend', function () {
+
+            packet.classList.remove('animate-packet');
+
+        });
+
+    }
+
+
+    /* ========================================= */
+    /* TERMINAL TYPING ANIMATION */
+    /* ========================================= */
+
+    const terminal = document.getElementById('terminalText');
+
+    const message =
+        '> whoami\n' +
+        'Aryan Kapoor\n' +
+        '> focus\n' +
+        'Data analytics | Computer science\n' +
+        '> status\n' +
+        'Ready to learn, build and solve problems.';
+
+    let index = 0;
+
+    function typeTerminal() {
+
+        if (reducedMotion.matches) {
+
+            terminal.textContent = message;
+
+            return;
+
+        }
+
+        terminal.textContent = message.slice(0, index++);
+
+        if (index <= message.length) {
+
+            setTimeout(typeTerminal, 24);
+
+        }
+
+    }
+
+    if (terminal) {
+
+        typeTerminal();
+
+    }
+
+
+    /* ========================================= */
+    /* TERMINAL MODE ACROSS ALL PAGES */
+    /* ========================================= */
+
+    const themeButton = document.getElementById('terminalModeButton');
+
+    function setTheme(active) {
+
+        document.body.classList.toggle('terminal-mode', active);
+
+        if (themeButton) {
+
+            themeButton.setAttribute(
+                'aria-pressed',
+                String(active)
+            );
+
+            themeButton.textContent = active
+
+                ? '>_ Exit Terminal'
+
+                : '>_ Terminal Mode';
+
+        }
+
+    }
+
+    try {
+
+        setTheme(
+            sessionStorage.getItem('portfolio-theme') === 'terminal'
+        );
+
+    } catch (error) {
+
+        setTheme(false);
+
+    }
+
+    if (themeButton) {
+
+        themeButton.addEventListener('click', function () {
+
+            const active =
+                !document.body.classList.contains('terminal-mode');
+
+            setTheme(active);
+
+            try {
+
+                sessionStorage.setItem(
+                    'portfolio-theme',
+                    active ? 'terminal' : 'default'
+                );
+
+            } catch (error) {
+
+                // Theme still works on the current page.
+
+            }
+
+        });
+
+    }
+
+
+    /* ========================================= */
+    /* SCROLL REVEAL ANIMATIONS */
+    /* ========================================= */
+
+    if (
+        'IntersectionObserver' in window &&
+        !reducedMotion.matches
+    ) {
+
+        const observer = new IntersectionObserver(
+
+            function (entries) {
+
+                entries.forEach(function (entry) {
+
+                    if (entry.isIntersecting) {
+
+                        entry.target.classList.add('reveal-visible');
+
+                        observer.unobserve(entry.target);
+
+                    }
+
+                });
+
+            },
+
+            {
+                threshold: 0,
+                rootMargin: '0px 0px -35px 0px'
+            }
+
+        );
+
+        document.body.classList.add('js-ready');
+
+        document.querySelectorAll('.reveal')
+            .forEach(function (section) {
+
+                observer.observe(section);
+
+            });
+
+    }
+
+
+    /* ========================================= */
+    /* CURSOR GLOW */
+    /* ========================================= */
+
+    const glow = document.getElementById('cursorGlow');
+
+    document.addEventListener('pointermove', function (event) {
+
+        if (
+            event.pointerType !== 'mouse' ||
+            reducedMotion.matches
+        ) {
+            return;
+        }
+
+        glow.style.left = event.clientX + 'px';
+
+        glow.style.top = event.clientY + 'px';
+
+        glow.style.opacity = '1';
+
+    });
+
+    document.addEventListener('pointerleave', function () {
+
+        glow.style.opacity = '0';
+
+    });
+
+
+    /* ========================================= */
+    /* PROJECT FILTERS */
+    /* ========================================= */
+
+    const filters = document.querySelectorAll('[data-filter]');
+
+    const projectCards = document.querySelectorAll('.project-card');
+
+    const projectCount = document.getElementById('projectCount');
+
+    filters.forEach(function (button) {
+
+        button.addEventListener('click', function () {
+
+            const category = button.dataset.filter;
+
+            let count = 0;
+
+            projectCards.forEach(function (card) {
+
+                card.hidden =
+                    category !== 'all' &&
+                    card.dataset.category !== category;
+
+                if (!card.hidden) {
+                    count++;
+                }
+
+            });
+
+            filters.forEach(function (filter) {
+
+                filter.setAttribute(
+                    'aria-pressed',
+                    String(filter === button)
+                );
+
+            });
+
+            if (projectCount) {
+
+                projectCount.textContent =
+                    count + (count === 1 ? ' project' : ' projects');
+
+            }
+
+            updateScroll();
+
+        });
+
+    });
+
+
+    /* ========================================= */
+    /* INTERACTIVE DATA ANALYTICS DASHBOARD */
+    /* Fictional sample data */
+    /* ========================================= */
+
+    const metrics = {
+
+        orders: [35, 55, 70, 70],
+
+        visits: [120, 90, 180, 150]
+
+    };
+
+    const metricSelect = document.getElementById('metricSelect');
+
+    const chart = document.getElementById('demoChart');
+
+    function updateChart() {
+
+        const metric = metricSelect.value;
+
+        const values = metrics[metric];
+
+        const max = Math.max(...values);
+
+        chart.querySelectorAll('.chart-col')
+            .forEach(function (column, i) {
+
+                column.querySelector('.chart-value')
+                    .textContent = values[i];
+
+                column.querySelector('.chart-bar')
+                    .style.setProperty(
+                        '--bar',
+                        values[i] / max * 100 + '%'
+                    );
+
+            });
+
+        document.getElementById('demoTotal').textContent =
+            values.reduce(function (total, value) {
+
+                return total + value;
+
+            }, 0);
+
+        document.getElementById('demoLabel').textContent =
+            metric === 'orders'
+                ? ' total orders'
+                : ' total website visits';
+
+        chart.setAttribute(
+            'aria-label',
+            'Monthly sample ' + metric
+        );
+
+    }
+
+    if (metricSelect && chart) {
+
+        metricSelect.addEventListener('change', updateChart);
+
+        updateChart();
+
+    }
+
+
+    /* ========================================= */
+    /* CERTIFICATE GALLERY AND LIGHTBOX */
+    /* ========================================= */
+
+    const certificates = document.querySelectorAll('.certification-card');
+
+    const dialog = document.getElementById('certificateModal');
+
+    const modalImage = document.getElementById('certificateModalImage');
+
+    const imageButton = document.getElementById('certificateImageButton');
+
+    const missing = document.getElementById('certificateMissing');
+
+    const closeButton = document.getElementById('closeCertificateModal');
+
+    let activeCard = null;
+
+    let request = 0;
+
+
+    /* SUPPORT BOTH CERTIFICATE FOLDER SPELLINGS */
+
+    function alternatePath(path) {
+
+        return path.includes('/certifcates/')
+
+            ? path.replace('/certifcates/', '/certificates/')
+
+            : path.replace('/certificates/', '/certifcates/');
+
+    }
+
+
+    /* CERTIFICATE THUMBNAILS */
+
+    certificates.forEach(function (card) {
+
+        const thumb = card.querySelector('.certificate-thumb');
+
+        function fallback() {
+
+            if (thumb.dataset.retried) {
+                return;
+            }
+
+            thumb.dataset.retried = 'true';
+
+            thumb.src = alternatePath(card.dataset.certificate);
+
+        }
+
+        thumb.addEventListener('error', fallback);
+
+        if (
+            thumb.complete &&
+            thumb.naturalWidth === 0
+        ) {
+            fallback();
+        }
+
+
+        /* OPEN CERTIFICATE */
+
+        card.addEventListener('click', function () {
+
+            activeCard = card;
+
+            const current = ++request;
+
+            document.getElementById('certificateModalTitle')
+                .textContent = card.dataset.title;
+
+            modalImage.alt =
+                card.dataset.title + ' — enlarged certificate';
+
+            imageButton.hidden = true;
+
+            missing.hidden = true;
+
+            document.body.style.overflow = 'hidden';
+
+            dialog.showModal();
+
+            closeButton.focus();
+
+
+            /* LOAD ORIGINAL CERTIFICATE IMAGE */
+
+            const loader = new Image();
+
+            let retried = false;
+
+            loader.onload = function () {
+
+                if (
+                    current !== request ||
+                    !dialog.open
+                ) {
+                    return;
+                }
+
+                modalImage.src = loader.src;
+
+                imageButton.hidden = false;
+
+            };
+
+
+            /* RETRY ALTERNATIVE IMAGE PATH */
+
+            loader.onerror = function () {
+
+                if (
+                    current !== request ||
+                    !dialog.open
+                ) {
+                    return;
+                }
+
+                if (!retried) {
+
+                    retried = true;
+
+                    loader.src = alternatePath(card.dataset.certificate);
+
+                } else {
+
+                    missing.hidden = false;
+
+                }
+
+            };
+
+            loader.src = card.dataset.certificate;
+
+        });
+
+    });
+
+
+    /* ========================================= */
+    /* CLOSE CERTIFICATE LIGHTBOX */
+    /* ========================================= */
+
+    if (dialog && closeButton && imageButton) {
+
+        closeButton.addEventListener('click', function () {
+
+            dialog.close();
+
+        });
+
+        imageButton.addEventListener('click', function () {
+
+            dialog.close();
+
+        });
+
+        dialog.addEventListener('click', function (event) {
+
+            if (event.target === dialog) {
+
+                dialog.close();
+
+            }
+
+        });
+
+        dialog.addEventListener('close', function () {
+
+            request++;
+
+            document.body.style.overflow = '';
+
+            if (activeCard) {
+
+                activeCard.focus({
+                    preventScroll: true
+                });
+
+            }
+
+        });
+
+    }
+
+});

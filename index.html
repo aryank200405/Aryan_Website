@@ -1,1363 +1,870 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bridging data, technology, and business through analytical thinking, innovation, and practical solutions.">
+    <title>Aryan Kapoor | Data Analytics &amp; Technology</title>
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-      content="Bridging data, technology, and business through analytical thinking, innovation, and practical solutions.">
-
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-
-     <title>Aryan Kapoor | Data Analytics &amp; Technology</title>
 </head>
 
-<body>
+<body data-page="home">
 
-    <!-- SCROLL PROGRESS -->
-    <div id="scrollProgress"></div>
+    <a class="skip-link" href="#mainContent">Skip to content</a>
+    <div id="scrollProgress" aria-hidden="true"></div>
+    <div id="cursorGlow" aria-hidden="true"></div>
 
-    <!-- CURSOR GLOW -->
-    <div id="cursorGlow"></div>
-
-
-    <!-- ================================================= -->
     <!-- DESKTOP NAVIGATION -->
-    <!-- ================================================= -->
 
     <header id="desktopMenu">
-
         <div class="nav-shell">
 
-            <a class="nav-brand"
-               href="#home">
-
-                <span class="brand-symbol">&gt;_</span>
-
-                <span class="brand-name">
-                    ARYAN.K
-                </span>
-
+            <a class="nav-brand" href="index.html#home">
+                <span class="brand-symbol">&gt;_</span> ARYAN.K
             </a>
 
-
-            <nav>
-
-                <a href="#home">Home</a>
-
-                <a href="#about">About</a>
-
-                <a href="#featured">Projects</a>
-
-                <a href="#skills">Skills</a>
-
-                <a href="#experience">Experience</a>
-
-                <a href="#education">Education</a>
-
-                <a href="#contact">Contact</a>
-
+            <nav aria-label="Main navigation">
+                <a href="index.html#home">Home</a>
+                <a href="index.html#about">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="index.html#skills">Skills</a>
+                <a href="strengths.html">Strengths</a>
+                <a href="journey.html">My Journey</a>
+                <a href="index.html#contact">Contact</a>
             </nav>
 
-
             <div class="nav-status">
-
-                <span class="nav-status-dot"></span>
-
-                ONLINE
-
+                <span class="status-dot"></span> ONLINE
             </div>
 
         </div>
-
     </header>
 
+    <!-- MOBILE NAVIGATION -->
 
-    <!-- ================================================= -->
-    <!-- MOBILE HEADER -->
-    <!-- ================================================= -->
-
-    <div id="mobileHeader">
-
-        <a class="mobile-brand"
-           href="#home">
-
-            <span>&gt;_</span>
-
-            ARYAN.K
-
+    <header id="mobileHeader">
+        <a class="mobile-brand" href="index.html#home">
+            <span>&gt;_</span> ARYAN.K
         </a>
 
-
-        <div id="hamburger">
-
+        <button id="hamburger" type="button"
+                aria-controls="mobileMenu"
+                aria-expanded="false"
+                aria-label="Open navigation">
             <span></span>
             <span></span>
             <span></span>
+        </button>
+    </header>
 
-        </div>
-
-    </div>
-
-
-    <!-- MOBILE MENU -->
-
-    <nav id="mobileMenu">
-
-        <a href="#home">Home</a>
-
-        <a href="#about">About</a>
-
-        <a href="#featured">Projects</a>
-
-        <a href="#skills">Skills</a>
-
-        <a href="#experience">Experience</a>
-
-        <a href="#education">Education</a>
-
-        <a href="#contact">Contact</a>
-
+    <nav id="mobileMenu" aria-label="Mobile navigation" inert>
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="strengths.html">Strengths</a>
+        <a href="journey.html">My Journey</a>
+        <a href="index.html#contact">Contact</a>
     </nav>
 
+    <main id="mainContent">
 
-    <main>
+        <!-- HERO SECTION -->
 
-        <!-- ================================================= -->
-        <!-- HERO -->
-        <!-- ================================================= -->
+        <section class="hero" id="home">
 
-        <section class="hero"
-                 id="home">
+            <div class="hero-scanline" aria-hidden="true"></div>
 
-            <div class="hero-scanline"></div>
-
-
-            <div class="cyber-particles"
-                 aria-hidden="true">
-
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-
+            <div class="cyber-particles" aria-hidden="true">
+                <span></span><span></span>
+                <span></span><span></span>
+                <span></span><span></span>
+                <span></span><span></span>
             </div>
-
 
             <div class="hero-text">
 
                 <div class="system-status">
-
-                    <span class="status-dot"></span>
-
-                    SYSTEM ONLINE
-
+                    <span class="status-dot"></span> SYSTEM ONLINE
                 </div>
-
 
                 <p class="hero-intro">
-
                     TECHNOLOGY • DATA • DIGITAL SOLUTIONS
-
                 </p>
 
-
-                <h1 id="easterEggTrigger"
-                    class="glitch"
-                    data-text="ARYAN KAPOOR"
-                    tabindex="0"
-                    role="button">
-
-                    ARYAN KAPOOR
-
+                <h1>
+                    <button id="easterEggTrigger"
+                            class="glitch"
+                            data-text="ARYAN KAPOOR"
+                            type="button"
+                            aria-label="Aryan Kapoor: activate data packet animation">
+                        ARYAN KAPOOR
+                    </button>
                 </h1>
 
-
                 <h2>
-
-                    Turning Data, Technology & Ideas Into Practical Solutions
-
+                    Turning Data, Technology &amp; Ideas Into Practical Solutions
                 </h2>
 
-
                 <p class="hero-catchphrase">
-
-                    Where data meets technology — and ideas become solutions.
-
+                    Curiosity. Clarity. Impact.
                 </p>
-
 
                 <p class="hero-description">
-
-                    Data Analytics student with a background in Computer Science
-                    and a growing interest in technology, software, databases,
-                    networking, analytics, and digital solutions.
-
+                    I am a Data Analytics student with a Computer Science
+                    background, exploring how data, software and business
+                    knowledge can turn complex problems into practical decisions.
                 </p>
-
 
                 <p class="tech-stack">
-
                     Python • SQL • HTML • CSS • JavaScript •
                     Data Analytics • Networking
-
                 </p>
 
-
-                <!-- TERMINAL -->
+                <!-- ANIMATED TERMINAL -->
 
                 <div class="terminal-card">
-
                     <div class="terminal-header">
-
-                        <div class="terminal-dots">
-
-                            <span></span>
-                            <span></span>
-                            <span></span>
-
+                        <div class="terminal-dots" aria-hidden="true">
+                            <span></span><span></span><span></span>
                         </div>
-
-
-                        <p>
-                            aryan@portfolio:~
-                        </p>
-
+                        <p>aryan@portfolio:~</p>
                     </div>
-
 
                     <div class="terminal-body">
-
-                        <span id="terminalText"></span>
-
-                        <span class="terminal-cursor">
-                            █
-                        </span>
-
+                        <span id="terminalText">&gt; whoami<br>Aryan Kapoor</span>
+                        <span class="terminal-cursor" aria-hidden="true">█</span>
                     </div>
-
                 </div>
-
 
                 <div class="hero-actions">
 
-                    <a class="primary-button"
-                       href="#featured">
-
+                    <a class="primary-button" href="projects.html">
                         Explore My Work
-
                     </a>
-
 
                     <a class="secondary-button"
                        href="https://www.linkedin.com/in/aryan-kapoor-ak2004/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-
+                       target="_blank" rel="noopener noreferrer">
                         View LinkedIn
-
                     </a>
 
+                    <a class="secondary-button"
+                       href="resume.pdf"
+                       download="Aryan-Kapoor-Resume.pdf">
+                        Download Résumé ↓
+                    </a>
 
                     <button id="terminalModeButton"
                             class="terminal-button"
-                            type="button">
-
+                            type="button" aria-pressed="false">
                         &gt;_ Terminal Mode
-
                     </button>
+
+                    <a class="secondary-button" href="journey.html">
+                        My Journey ↗
+                    </a>
 
                 </div>
 
-            </div>
+                <p class="hero-hint">
+                    Explore my projects, read my journey, switch to Terminal Mode,
+                    or click my name to discover a hidden animation.
+                </p>
 
+            </div>
         </section>
 
+        <!-- ABOUT ME -->
 
+        <section class="about reveal" id="about">
 
-        <!-- ================================================= -->
-        <!-- ABOUT -->
-        <!-- ================================================= -->
-
-        <section class="about reveal"
-                 id="about">
-
-            <h2>
-                About Me
-            </h2>
-
+            <p class="section-kicker">01 / PROFILE</p>
+            <h2>About Me</h2>
 
             <div class="about-layout">
 
                 <div class="about-photo">
 
                     <div class="about-photo-frame">
-
                         <img src="images/professional.png"
                              alt="Professional portrait of Aryan Kapoor">
-
-
                         <div class="photo-corner photo-corner-one"></div>
-
                         <div class="photo-corner photo-corner-two"></div>
-
                     </div>
 
-
                     <div class="about-photo-label">
-
-                        <span class="about-status"></span>
-
+                        <span class="status-dot"></span>
                         Data Analytics Student
-
                     </div>
 
                 </div>
-
 
                 <div class="about-content">
 
                     <p class="about-intro">
-
                         Building at the intersection of
-
-                        <strong>
-                            technology, data analytics, and business.
-                        </strong>
-
+                        <strong>technology, data analytics, and business.</strong>
                     </p>
 
-
                     <p>
-
-                        I enjoy understanding problems, working with
-                        information, and using technology to create
-                        practical solutions.
-
+                        I enjoy understanding problems, working with information,
+                        and using technology to create practical solutions.
+                        What draws me to data analytics is the ability to turn
+                        complex information into something useful and understandable.
                     </p>
 
-
                     <p>
-
-                        My academic and technical experience includes
-                        programming, database design, responsive web
-                        development, networking, data analysis, mobile
-                        development, and user-focused digital solutions.
-
+                        My academic and technical experience includes programming,
+                        database design, responsive web development, networking,
+                        data analysis, mobile development, and user-focused
+                        digital solutions.
                     </p>
 
-
                     <p>
-
                         Alongside my technical development, my professional
-                        experience has strengthened my communication,
-                        leadership, analytical thinking, problem solving,
-                        and ability to work effectively in fast-paced
-                        environments.
-
+                        experience has strengthened my communication, leadership,
+                        analytical thinking, problem solving, and ability to
+                        work effectively in fast-paced environments.
                     </p>
-
 
                     <div class="about-tags">
-
                         <span>Data Analytics</span>
-
                         <span>Computer Science</span>
-
                         <span>Problem Solving</span>
-
                         <span>Digital Solutions</span>
+                    </div>
 
+                    <div class="quick-links">
+                        <a href="#experience">Experience ↓</a>
+                        <a href="#education">Education &amp; certificates ↓</a>
                     </div>
 
                 </div>
+            </div>
 
+            <!-- MISSION AND VISION -->
+
+            <div class="mission-grid">
+
+                <article class="focus-card">
+                    <h3>My Mission</h3>
+                    <p>
+                        Use data, technology and analytical thinking
+                        to solve practical problems and communicate
+                        solutions clearly.
+                    </p>
+                </article>
+
+                <article class="focus-card">
+                    <h3>My Vision</h3>
+                    <p>
+                        Grow into a technology professional who connects
+                        data-driven insights with business needs and
+                        builds solutions that make a meaningful difference.
+                    </p>
+                </article>
+
+            </div>
+
+            <div class="section-cta">
+                <a class="contact-link" href="journey.html">
+                    Read my story and personal journal →
+                </a>
             </div>
 
         </section>
 
+        <!-- AREAS OF INTEREST -->
 
+        <section class="focus-section reveal" id="focus">
 
-        <!-- ================================================= -->
-        <!-- FOCUS -->
-        <!-- ================================================= -->
-
-        <section class="focus-section reveal">
-
-            <h2>
-                What I Focus On
-            </h2>
-
+            <p class="section-kicker">02 / INTERESTS</p>
+            <h2>What I Focus On</h2>
 
             <p class="section-intro">
-
-                The areas I am actively developing through
-                education, projects, and practical experience.
-
+                The areas I am actively developing through education,
+                projects, and practical experience.
             </p>
-
 
             <div class="focus-container">
 
-
                 <article class="focus-card">
-
-                    <div class="focus-icon">
-                        01
-                    </div>
-
-                    <h3>
-                        Data Analytics
-                    </h3>
-
+                    <div class="focus-icon">01</div>
+                    <h3>Data Analytics</h3>
                     <p>
-
                         Using data, SQL, Python, visualization,
-                        and analytical thinking to understand
-                        information and support better decisions.
-
+                        and analytical thinking to understand information
+                        and support better decisions.
                     </p>
-
                 </article>
 
-
                 <article class="focus-card">
-
-                    <div class="focus-icon">
-                        02
-                    </div>
-
-                    <h3>
-                        Computer Science
-                    </h3>
-
+                    <div class="focus-icon">02</div>
+                    <h3>Computer Science</h3>
                     <p>
-
                         Programming, software concepts, databases,
                         problem solving, systems, and computational thinking.
-
                     </p>
-
                 </article>
 
-
                 <article class="focus-card">
-
-                    <div class="focus-icon">
-                        03
-                    </div>
-
-                    <h3>
-                        Digital Solutions
-                    </h3>
-
+                    <div class="focus-icon">03</div>
+                    <h3>Digital Solutions</h3>
                     <p>
-
                         Building responsive websites and practical technology
                         solutions with a focus on usability, accessibility,
                         and real-world needs.
-
                     </p>
-
                 </article>
 
             </div>
-
         </section>
 
+        <!-- FEATURED PROJECTS PREVIEW -->
 
+        <section class="featured reveal" id="featured">
 
-        <!-- ================================================= -->
-        <!-- PROJECTS -->
-        <!-- ================================================= -->
-
-        <section class="featured reveal"
-                 id="featured">
-
-            <h2>
-                Featured Projects
-            </h2>
-
+            <p class="section-kicker">03 / SELECTED WORK</p>
+            <h2>Featured Projects</h2>
 
             <p class="section-intro">
-
-                A selection of technical projects demonstrating my development
-                across databases, web technologies, programming, networking,
-                and problem solving.
-
+                A preview of my technical work. Explore the full project
+                lab for more projects, filters and an interactive data dashboard.
             </p>
-
 
             <div class="projects-container">
 
+                <article class="project-card" data-category="data">
 
-                <article class="project-card">
+                    <div class="project-visual" aria-hidden="true">
+                        <span>DB</span><i></i><i></i><i></i>
+                    </div>
 
-                    <p class="project-category">
-                        DATABASE & DATA
-                    </p>
-
-                    <h3>
-                        Hotel Management Database
-                    </h3>
+                    <p class="project-category">DATABASE &amp; DATA</p>
+                    <h3>Hotel Management Database</h3>
 
                     <p>
-
                         Designed a database solution for hotel management,
                         translating business requirements into an organized
                         data structure and practical technical system.
-
                     </p>
 
                     <div class="project-tags">
-
                         <span>SQL</span>
-
                         <span>Database Design</span>
-
                         <span>Data Management</span>
-
                     </div>
 
                 </article>
 
+                <article class="project-card" data-category="web">
 
-                <article class="project-card">
-
-                    <p class="project-category">
-                        WEB & USER EXPERIENCE
-                    </p>
-
-                    <h3>
-                        Health & Wellness Website Redesign
-                    </h3>
-
-                    <p>
-
-                        Contributed to the redesign of Dalhousie University's
-                        Health and Wellness web content with a focus on
-                        usability, accessibility, information organization,
-                        and user-focused design.
-
-                    </p>
-
-                    <div class="project-tags">
-
-                        <span>Web Design</span>
-
-                        <span>UX</span>
-
-                        <span>Accessibility</span>
-
+                    <div class="project-visual" aria-hidden="true">
+                        <span>WEB</span><i></i><i></i><i></i>
                     </div>
 
-                </article>
-
-
-                <article class="project-card">
-
-                    <p class="project-category">
-                        FRONT-END DEVELOPMENT
-                    </p>
-
-                    <h3>
-                        Responsive Portfolio Website
-                    </h3>
+                    <p class="project-category">FRONT-END DEVELOPMENT</p>
+                    <h3>Responsive Portfolio Website</h3>
 
                     <p>
-
                         Designed and developed this responsive technology
                         portfolio using HTML, CSS, Flexbox, CSS Grid,
                         media queries, and JavaScript.
-
                     </p>
 
                     <div class="project-tags">
-
                         <span>HTML5</span>
-
                         <span>CSS3</span>
-
                         <span>JavaScript</span>
-
                         <span>CSS Grid</span>
-
                     </div>
+
+                    <a class="project-link"
+                       href="https://github.com/aryank200405/Aryan_Website"
+                       target="_blank" rel="noopener noreferrer">
+                        View source code ↗
+                    </a>
 
                 </article>
 
+                <article class="project-card" data-category="data">
 
-                <article class="project-card">
+                    <div class="project-visual" aria-hidden="true">
+                        <span>PY</span><i></i><i></i><i></i>
+                    </div>
 
-                    <p class="project-category">
-                        NETWORKING
-                    </p>
-
-                    <h3>
-                        Networking & Troubleshooting
-                    </h3>
+                    <p class="project-category">PYTHON &amp; DATA ANALYTICS</p>
+                    <h3>Spotify Listening Data Explorer</h3>
 
                     <p>
-
-                        Completed practical exercises involving network
-                        connectivity, switching, routing, packet analysis,
-                        configuration, and troubleshooting.
-
+                        Developed a menu-driven Python coursework project
+                        to explore a Spotify CSV dataset. Used searching,
+                        filtering and CSV output to turn a collection of
+                        songs into useful results.
                     </p>
 
                     <div class="project-tags">
-
-                        <span>Cisco</span>
-
-                        <span>Networking</span>
-
-                        <span>Troubleshooting</span>
-
+                        <span>Python</span>
+                        <span>CSV</span>
+                        <span>Data Processing</span>
                     </div>
 
                 </article>
 
             </div>
 
+            <div class="section-cta">
+                <a class="linkedin-button" href="projects.html">
+                    Explore all six projects →
+                </a>
+            </div>
+
         </section>
 
+        <!-- TECHNICAL SKILLS -->
 
+        <section class="skills reveal" id="skills">
 
-        <!-- ================================================= -->
-        <!-- SKILLS -->
-        <!-- ================================================= -->
-
-        <section class="skills reveal"
-                 id="skills">
-
-            <h2>
-                Technical Skills
-            </h2>
-
+            <p class="section-kicker">04 / TOOLKIT</p>
+            <h2>Technical Skills</h2>
 
             <p class="section-intro">
-
-                Technologies and technical areas I am building
-                experience with through coursework and projects.
-
+                Technologies I am building experience with through
+                coursework and projects.
             </p>
-
 
             <div class="skills-container">
 
-
                 <div class="skill-item">
-
-                    <img src="images/skills/html5.png"
-                         alt="HTML5 logo">
-
+                    <img src="images/skills/html5.png" alt="HTML5 logo" loading="lazy">
                     <h3>HTML5</h3>
-
-                    <span>
-                        &gt; module loaded
-                    </span>
-
+                    <p>Building semantic page structure and accessible content.</p>
+                    <span aria-hidden="true">&gt; module loaded</span>
                 </div>
 
-
                 <div class="skill-item">
-
-                    <img src="images/skills/css3.png"
-                         alt="CSS3 logo">
-
+                    <img src="images/skills/css3.png" alt="CSS3 logo" loading="lazy">
                     <h3>CSS3</h3>
-
-                    <span>
-                        &gt; module loaded
-                    </span>
-
+                    <p>Styling responsive layouts with Grid, Flexbox and animations.</p>
+                    <span aria-hidden="true">&gt; module loaded</span>
                 </div>
 
-
                 <div class="skill-item">
-
-                    <img src="images/skills/javascript.png"
-                         alt="JavaScript logo">
-
+                    <img src="images/skills/javascript.png" alt="JavaScript logo" loading="lazy">
                     <h3>JavaScript</h3>
-
-                    <span>
-                        &gt; module loaded
-                    </span>
-
+                    <p>Creating the hamburger menu, terminal mode and lightbox.</p>
+                    <span aria-hidden="true">&gt; module loaded</span>
                 </div>
 
-
                 <div class="skill-item">
-
-                    <img src="images/skills/python.png"
-                         alt="Python logo">
-
+                    <img src="images/skills/python.png" alt="Python logo" loading="lazy">
                     <h3>Python</h3>
-
-                    <span>
-                        &gt; module loaded
-                    </span>
-
+                    <p>Writing programs to process information and solve problems.</p>
+                    <span aria-hidden="true">&gt; module loaded</span>
                 </div>
 
-
                 <div class="skill-item">
-
-                    <img src="images/skills/sql.png"
-                         alt="SQL logo">
-
+                    <img src="images/skills/sql.png" alt="SQL logo" loading="lazy">
                     <h3>SQL</h3>
-
-                    <span>
-                        &gt; module loaded
-                    </span>
-
+                    <p>Organizing and querying data in database coursework.</p>
+                    <span aria-hidden="true">&gt; module loaded</span>
                 </div>
 
-
                 <div class="skill-item">
-
-                    <img src="images/skills/github.png"
-                         alt="GitHub logo">
-
+                    <img src="images/skills/github.png" alt="GitHub logo" loading="lazy">
                     <h3>GitHub</h3>
-
-                    <span>
-                        &gt; module loaded
-                    </span>
-
+                    <p>Version control and publishing this portfolio.</p>
+                    <span aria-hidden="true">&gt; module loaded</span>
                 </div>
 
-
                 <div class="skill-item">
-
-                    <img src="images/skills/networking.png"
-                         alt="Networking symbol">
-
+                    <img src="images/skills/networking.png" alt="Networking logo" loading="lazy">
                     <h3>Networking</h3>
-
-                    <span>
-                        &gt; module loaded
-                    </span>
-
+                    <p>Practising connectivity, routing and troubleshooting.</p>
+                    <span aria-hidden="true">&gt; module loaded</span>
                 </div>
 
-
                 <div class="skill-item">
-
-                    <img src="images/skills/linux.png"
-                         alt="Linux logo">
-
+                    <img src="images/skills/linux.png" alt="Linux logo" loading="lazy">
                     <h3>Linux</h3>
+                    <p>Learning command-line and operating-system fundamentals.</p>
+                    <span aria-hidden="true">&gt; module loaded</span>
+                </div>
 
-                    <span>
-                        &gt; module loaded
-                    </span>
+            </div>
 
+            <!-- LINK TO SEPARATE SOFT SKILLS PAGE -->
+
+            <div class="soft-skills">
+
+                <h3>Beyond technical skills</h3>
+
+                <p class="section-intro">
+                    Communication, teamwork, leadership, adaptability,
+                    problem solving and critical thinking are part of
+                    how I approach work.
+                </p>
+
+                <div class="section-cta">
+                    <a class="linkedin-button" href="strengths.html">
+                        Explore my professional strengths →
+                    </a>
                 </div>
 
             </div>
 
         </section>
 
+        <!-- PROFESSIONAL EXPERIENCE -->
 
+        <section class="experience reveal" id="experience">
 
-        <!-- ================================================= -->
-        <!-- EXPERIENCE -->
-        <!-- ================================================= -->
-
-        <section class="experience reveal"
-                 id="experience">
-
-            <h2>
-                Professional Experience
-            </h2>
-
+            <p class="section-kicker">05 / EXPERIENCE</p>
+            <h2>Professional Experience</h2>
 
             <p class="section-intro">
-
                 Experience strengthening my understanding of technology,
                 operations, leadership, systems, and analytical problem solving.
-
             </p>
-
 
             <div class="experience-container">
 
-
                 <article class="experience-card">
 
                     <div class="experience-heading">
-
                         <h3>TELUS</h3>
-
-                        <h4>
-                            Consumer Sales Representative
-                        </h4>
-
+                        <h4>Consumer Sales Representative</h4>
                     </div>
 
-
-                    <p class="experience-focus">
-                        Technology & Client Solutions
-                    </p>
-
+                    <p class="experience-focus">Technology &amp; Client Solutions</p>
 
                     <p>
-
-                        Support customers with mobile technology,
-                        home internet, smart home solutions,
-                        device onboarding, data transfers,
+                        Support customers with mobile technology, home internet,
+                        smart home solutions, device onboarding, data transfers,
                         account troubleshooting, and service configuration.
-
                     </p>
 
-
                     <p>
-
-                        Work with CRM, point-of-sale, account,
-                        and authorization systems while maintaining
-                        accuracy, privacy, and compliance.
-
+                        Work with CRM, point-of-sale, account, and authorization
+                        systems while maintaining accuracy, privacy, and compliance.
                     </p>
 
                 </article>
 
-
                 <article class="experience-card">
 
                     <div class="experience-heading">
-
                         <h3>Neo Financial</h3>
-
-                        <h4>
-                            Lead Financial Services Representative
-                        </h4>
-
+                        <h4>Lead Financial Services Representative</h4>
                     </div>
 
-
-                    <p class="experience-focus">
-                        FinTech & Leadership
-                    </p>
-
+                    <p class="experience-focus">FinTech &amp; Leadership</p>
 
                     <p>
-
                         Worked with customers to understand financial needs
-                        and recommend digital banking, credit, and savings
-                        products.
-
+                        and recommend digital banking, credit, and savings products.
                     </p>
 
-
                     <p>
-
-                        Trained and mentored new representatives,
-                        strengthening leadership, communication,
-                        product knowledge, and performance-focused
-                        problem solving.
-
+                        Trained and onboarded new representatives and
+                        consistently met or exceeded daily sales targets.
                     </p>
 
                 </article>
 
-
                 <article class="experience-card">
 
                     <div class="experience-heading">
-
                         <h3>Hertz</h3>
-
-                        <h4>
-                            Customer Service Sales Specialist
-                        </h4>
-
+                        <h4>Customer Service Sales Specialist</h4>
                     </div>
 
-
-                    <p class="experience-focus">
-                        Operations & Systems
-                    </p>
-
+                    <p class="experience-focus">Operations &amp; Systems</p>
 
                     <p>
-
                         Supported high-volume operations involving customer
                         information, reservations, billing, inventory,
                         and service requirements.
-
                     </p>
 
-
                     <p>
-
                         Developed experience in operational decision-making,
                         process efficiency, issue resolution, and managing
                         information across multiple systems.
-
                     </p>
 
                 </article>
 
-
                 <article class="experience-card">
 
                     <div class="experience-heading">
-
                         <h3>Spatz Theatre</h3>
-
-                        <h4>
-                            Site Manager
-                        </h4>
-
+                        <h4>Site Manager</h4>
                     </div>
 
-
-                    <p class="experience-focus">
-                        Leadership & Operations
-                    </p>
-
+                    <p class="experience-focus">Leadership &amp; Operations</p>
 
                     <p>
-
-                        Led teams and coordinated clients,
-                        production crews, vendors, and venue personnel
-                        during large-scale events.
-
+                        Led teams and coordinated clients, production crews,
+                        vendors, and venue personnel during large-scale events.
                     </p>
 
-
                     <p>
-
-                        Developed strong skills in leadership,
-                        scheduling, risk management, prioritization,
-                        communication, and fast-paced problem solving.
-
+                        Coordinated front-of-house operations and helped maintain
+                        a safe, welcoming environment for up to 750 patrons.
                     </p>
 
                 </article>
 
             </div>
-
         </section>
 
-
-
-        <!-- ================================================= -->
         <!-- EDUCATION -->
-        <!-- ================================================= -->
 
-        <section class="education reveal"
-                 id="education">
+        <section class="education reveal" id="education">
 
-            <h2>
-                Education
-            </h2>
-
+            <p class="section-kicker">06 / LEARNING</p>
+            <h2>Education</h2>
 
             <p class="section-intro">
-
-                Academic experience supporting my development across
-                data analytics, computer science, programming,
-                databases, and technology.
-
+                Academic experience supporting my development across data
+                analytics, computer science, programming, databases, and technology.
             </p>
 
-
             <div class="education-container">
-
 
                 <article class="education-card">
 
                     <img src="images/schools/nscc.png"
                          alt="Nova Scotia Community College logo"
-                         class="school-logo">
+                         class="school-logo" loading="lazy">
 
-
-                    <p class="education-label">
-                        FIELD OF STUDY
-                    </p>
-
-
-                    <h3>
-                        Data Analytics
-                    </h3>
-
+                    <p class="education-label">FIELD OF STUDY</p>
+                    <h3>Data Analytics</h3>
 
                     <p class="study-focus">
-
-                        <strong>
-                            Data Analysis • SQL • Python • Data Visualization
-                        </strong>
-
+                        <strong>Data Analysis • SQL • Python • Data Visualization</strong>
                     </p>
 
-
                     <p>
-
-                        Developing practical skills in data analysis,
-                        database management, visualization, programming,
-                        and interpreting information to support technology
-                        and business decisions.
-
+                        Developing practical skills in data analysis, database
+                        management, visualization, programming, and interpreting
+                        information to support technology and business decisions.
                     </p>
 
                 </article>
-
 
                 <article class="education-card">
 
                     <img src="images/schools/dalhousie.png"
                          alt="Dalhousie University logo"
-                         class="school-logo">
+                         class="school-logo" loading="lazy">
 
-
-                    <p class="education-label">
-                        FIELD OF STUDY
-                    </p>
-
-
-                    <h3>
-                        Computer Science
-                    </h3>
-
+                    <p class="education-label">FIELD OF STUDY</p>
+                    <h3>Computer Science</h3>
 
                     <p class="study-focus">
-
                         <strong>
-
-                            Programming • Database Systems •
-                            Web Development • Software Development
-
+                            Programming • Database Systems • Web Development •
+                            Software Development
                         </strong>
-
                     </p>
 
-
                     <p>
-
-                        Developed experience in programming,
-                        database design, web development,
-                        mobile development, networking,
+                        Developed experience in programming, database design,
+                        web development, mobile development, networking,
                         software concepts, and technical problem solving.
-
                     </p>
 
                 </article>
 
             </div>
 
-
-
-            <!-- ================================================= -->
-            <!-- CERTIFICATES -->
-            <!-- ================================================= -->
+            <!-- CERTIFICATE GALLERY -->
 
             <div class="certifications">
 
-                <h3>
-                    Technical Certifications
-                </h3>
-
+                <h3>Technical Certifications</h3>
 
                 <p class="certification-intro">
-
-                    Click a certification to view the certificate.
-
+                    Select a certificate thumbnail to enlarge it.
+                    Click the enlarged image again to close it.
                 </p>
-
 
                 <div class="certifications-container">
 
-
-                    <!-- FUNDAMENTALS -->
-
-                    <button class="certification-card"
-                            type="button"
+                    <button class="certification-card" type="button"
+                            aria-haspopup="dialog"
                             data-certificate="images/certifcates/fundamentals.png"
                             data-title="Fundamentals of Cisco Networking">
 
-                        <p class="certification-provider">
+                        <img class="certificate-thumb"
+                             src="images/certifcates/fundamentals.png"
+                             alt="Fundamentals of Cisco Networking certificate"
+                             loading="lazy">
 
-                            CISCO NETWORKING
-
-                        </p>
-
-
-                        <h4>
-
-                            Fundamentals of Cisco Networking
-
-                        </h4>
-
-
-                        <p>
-
+                        <span class="certification-provider">CISCO NETWORKING</span>
+                        <strong class="certificate-title">Fundamentals of Cisco Networking</strong>
+                        <span class="certificate-description">
                             Networking foundations and infrastructure concepts.
-
-                        </p>
-
-
-                        <span class="view-certificate">
-
-                            View Certificate →
-
                         </span>
+                        <span class="view-certificate">View Certificate ↗</span>
 
                     </button>
 
-
-                    <!-- NETWORKING BASICS -->
-
-                    <button class="certification-card"
-                            type="button"
+                    <button class="certification-card" type="button"
+                            aria-haspopup="dialog"
                             data-certificate="images/certifcates/basics.png"
                             data-title="Networking Basics">
 
-                        <p class="certification-provider">
+                        <img class="certificate-thumb"
+                             src="images/certifcates/basics.png"
+                             alt="Networking Basics certificate"
+                             loading="lazy">
 
-                            NETWORKING FOUNDATIONS
-
-                        </p>
-
-
-                        <h4>
-
-                            Networking Basics
-
-                        </h4>
-
-
-                        <p>
-
+                        <span class="certification-provider">NETWORKING FOUNDATIONS</span>
+                        <strong class="certificate-title">Networking Basics</strong>
+                        <span class="certificate-description">
                             Core networking concepts, addressing,
                             communication, and connectivity.
-
-                        </p>
-
-
-                        <span class="view-certificate">
-
-                            View Certificate →
-
                         </span>
+                        <span class="view-certificate">View Certificate ↗</span>
 
                     </button>
 
-
-                    <!-- SWITCHING -->
-
-                    <button class="certification-card"
-                            type="button"
+                    <button class="certification-card" type="button"
+                            aria-haspopup="dialog"
                             data-certificate="images/certifcates/switching.png"
-                            data-title="Switching & Routing">
+                            data-title="Switching &amp; Routing">
 
-                        <p class="certification-provider">
+                        <img class="certificate-thumb"
+                             src="images/certifcates/switching.png"
+                             alt="Switching and Routing certificate"
+                             loading="lazy">
 
-                            CISCO NETWORKING
-
-                        </p>
-
-
-                        <h4>
-
-                            Switching & Routing
-
-                        </h4>
-
-
-                        <p>
-
+                        <span class="certification-provider">CISCO NETWORKING</span>
+                        <strong class="certificate-title">Switching &amp; Routing</strong>
+                        <span class="certificate-description">
                             Practical learning involving switching,
                             routing, and network connectivity.
-
-                        </p>
-
-
-                        <span class="view-certificate">
-
-                            View Certificate →
-
                         </span>
+                        <span class="view-certificate">View Certificate ↗</span>
 
                     </button>
 
                 </div>
-
             </div>
 
         </section>
 
-
-
-        <!-- ================================================= -->
         <!-- CONTACT -->
-        <!-- ================================================= -->
 
-        <section class="contact reveal"
-                 id="contact">
+        <section class="contact reveal" id="contact">
 
-            <p class="contact-label">
-
-                LET'S CONNECT
-
-            </p>
-
-
-            <h2>
-
-                Technology. Data. Problem Solving.
-
-            </h2>
-
+            <p class="section-kicker">07 / CONNECT</p>
+            <p class="contact-label">LET'S CONNECT</p>
+            <h2>Technology. Data. Problem Solving.</h2>
 
             <p>
-
-                I am continuing to build my experience across
-                data analytics, computer science, software,
-                networking, and business-focused technology.
-
+                I am continuing to build my experience across data analytics,
+                computer science, software, networking, and business-focused technology.
             </p>
-
 
             <a class="linkedin-button"
                href="https://www.linkedin.com/in/aryan-kapoor-ak2004/"
-               target="_blank"
-               rel="noopener noreferrer">
-
+               target="_blank" rel="noopener noreferrer">
                 Connect with Me on LinkedIn
-
             </a>
 
+            <div class="contact-actions">
+
+                <a class="contact-link"
+                   href="https://github.com/aryank200405"
+                   target="_blank" rel="noopener noreferrer">
+                    Explore GitHub ↗
+                </a>
+
+                <a class="contact-link" href="resume.pdf"
+                   download="Aryan-Kapoor-Resume.pdf">
+                    Download résumé ↓
+                </a>
+
+            </div>
         </section>
 
     </main>
 
-
-
-    <!-- ================================================= -->
     <!-- FOOTER -->
-    <!-- ================================================= -->
 
     <footer class="site-footer">
 
-        <h3>
-            ARYAN KAPOOR
-        </h3>
+        <h3>ARYAN KAPOOR</h3>
+        <p>Data Analytics • Computer Science • Digital Solutions</p>
 
-
-        <p>
-            Data Analytics • Computer Science • Digital Solutions
-        </p>
-
-
-        <div class="footer-links">
-
-            <a href="#home">
-                Back to Top
-            </a>
-
+        <nav class="footer-links" aria-label="Secondary navigation">
 
             <a href="https://www.linkedin.com/in/aryan-kapoor-ak2004/"
-               target="_blank"
-               rel="noopener noreferrer">
+               target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
 
-                LinkedIn
+            <a href="https://github.com/aryank200405"
+               target="_blank" rel="noopener noreferrer">GitHub ↗</a>
 
+            <a href="resume.pdf" download="Aryan-Kapoor-Resume.pdf">
+                Download Résumé ↓
             </a>
 
-        </div>
+            <a href="#mainContent">Back to Top ↑</a>
+            <a href="journey.html">Personal journal ↗</a>
 
+        </nav>
 
-        <p class="copyright">
-
-            © 2026 Aryan Kapoor
-
-        </p>
+        <p class="copyright">© 2026 Aryan Kapoor</p>
 
     </footer>
 
+    <!-- ADVANCED CSS ANIMATION -->
 
+    <div id="dataPacket" aria-hidden="true"></div>
 
-    <!-- PRACTICAL 8 DATA PACKET -->
+    <!-- CERTIFICATE LIGHTBOX -->
 
-    <div id="dataPacket"
-         aria-hidden="true">
-    </div>
-
-
-
-    <!-- ================================================= -->
-    <!-- CERTIFICATE POPUP -->
-    <!-- ================================================= -->
-
-    <div id="certificateModal"
-         class="certificate-modal"
-         aria-hidden="true">
-
-
-        <div class="certificate-modal-overlay"></div>
-
+    <dialog id="certificateModal" class="certificate-modal"
+            aria-labelledby="certificateModalTitle">
 
         <div class="certificate-modal-content">
 
-
             <button id="closeCertificateModal"
                     class="certificate-close"
-                    type="button"
-                    aria-label="Close certificate">
+                    type="button" aria-label="Close certificate">×</button>
 
-                ×
+            <p class="certificate-modal-label">CERTIFICATE VIEWER</p>
 
+            <h3 id="certificateModalTitle">Certificate</h3>
+
+            <button id="certificateImageButton"
+                    class="certificate-image-wrapper"
+                    type="button" aria-label="Close enlarged certificate">
+                <img id="certificateModalImage" alt="Enlarged certificate">
             </button>
 
-
-            <p class="certificate-modal-label">
-
-                VERIFIED CERTIFICATE
-
+            <p id="certificateMissing" role="status" hidden>
+                Certificate image could not be loaded.
             </p>
 
-
-            <h3 id="certificateModalTitle">
-
-                Certificate
-
-            </h3>
-
-
-            <div class="certificate-image-wrapper">
-
-                <img id="certificateModalImage"
-                     src=""
-                     alt="Certificate screenshot">
-
-            </div>
-
-
-            <p id="certificateMissing"
-               class="certificate-missing">
-
-                Certificate image unavailable.
-
+            <p class="certificate-hint">
+                Click the image, outside the panel, or press Esc to close.
             </p>
 
         </div>
-
-    </div>
-
+    </dialog>
 
     <script src="main.js"></script>
-
 </body>
-
 </html>
