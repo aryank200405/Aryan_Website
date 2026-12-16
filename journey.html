@@ -16,16 +16,21 @@
 
     <!-- GOOGLE FONTS -->
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
 
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
           rel="stylesheet">
 
     <!-- EXTERNAL CSS -->
 
-    <link rel="stylesheet" href="style.css?v=20261216-journey4">
+    <link rel="stylesheet"
+          href="style.css?v=20261216-journey5">
+
 
     <!-- JOURNEY PHOTOGRAPH STYLING -->
 
@@ -40,6 +45,7 @@
             position: relative;
             isolation: isolate;
             overflow: hidden;
+
             min-height: clamp(210px, 25vw, 300px);
 
             background-color: #14263b;
@@ -66,7 +72,7 @@
 
             z-index: -1;
 
-            transition: transform 0.7s ease;
+            transition: transform .7s ease;
 
         }
 
@@ -80,13 +86,12 @@
 
             background: linear-gradient(
                 135deg,
-                rgba(8, 20, 35, 0.75),
-                rgba(8, 20, 35, 0.15)
+                rgba(8, 20, 35, .65),
+                rgba(8, 20, 35, .12)
             );
 
             opacity: 1;
             z-index: 0;
-
             pointer-events: none;
 
         }
@@ -97,11 +102,14 @@
             z-index: 1;
 
             color: white;
-            background: rgba(10, 20, 35, 0.65);
+
+            background: rgba(10, 20, 35, .65);
 
             padding: 8px 12px;
 
-            border: 1px solid rgba(255, 255, 255, 0.3);
+            border: 1px solid
+                rgba(255, 255, 255, .3);
+
             border-radius: 6px;
 
             backdrop-filter: blur(8px);
@@ -118,9 +126,10 @@
 
             font-size: clamp(3rem, 7vw, 5rem);
 
-            opacity: 0.95;
+            opacity: .95;
 
-            text-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+            text-shadow:
+                0 4px 15px rgba(0, 0, 0, .7);
 
         }
 
@@ -137,6 +146,7 @@
 
         }
 
+
         /* DESKTOP PHOTOGRAPHS */
 
         @media (min-width: 1001px) {
@@ -150,9 +160,11 @@
 
         }
 
+
         /* TABLET PHOTOGRAPHS */
 
-        @media (min-width: 600px) and (max-width: 1000px) {
+        @media (min-width: 600px)
+        and (max-width: 1000px) {
 
             body[data-page="journey"]
             .journey-chapter[id] .journey-chapter-art {
@@ -162,6 +174,7 @@
             }
 
         }
+
 
         /* MOBILE PHOTOGRAPHS */
 
@@ -176,6 +189,7 @@
             }
 
         }
+
 
         /* REDUCED MOTION ACCESSIBILITY */
 
@@ -203,12 +217,16 @@
 <body data-page="journey">
 
     <a class="skip-link" href="#mainContent">
+
         Skip to content
+
     </a>
 
-    <div id="scrollProgress" aria-hidden="true"></div>
+    <div id="scrollProgress"
+         aria-hidden="true"></div>
 
-    <div id="cursorGlow" aria-hidden="true"></div>
+    <div id="cursorGlow"
+         aria-hidden="true"></div>
 
 
     <!-- ========================================== -->
@@ -266,7 +284,9 @@
 
         <a class="mobile-brand" href="index.html#home">
 
-            <span>&gt;_</span> ARYAN.K
+            <span>&gt;_</span>
+
+            ARYAN.K
 
         </a>
 
@@ -283,6 +303,7 @@
         </button>
 
     </header>
+
 
     <nav id="mobileMenu"
          aria-label="Mobile navigation"
@@ -344,13 +365,15 @@
 
                 <div class="hero-actions">
 
-                    <a class="primary-button" href="#story">
+                    <a class="primary-button"
+                       href="#story">
 
                         Read My Story ↓
 
                     </a>
 
-                    <a class="secondary-button" href="#journal">
+                    <a class="secondary-button"
+                       href="#journal">
 
                         Personal Journal
 
@@ -373,6 +396,23 @@
 
 
         <!-- ====================================== -->
+        <!-- LIVE WEATHER EXPERIENCE                -->
+        <!-- ====================================== -->
+
+        <!--
+            journey-weather.js automatically creates
+            the interactive weather section here.
+
+            Features:
+            Live Halifax and Kuwait weather
+            Weather-based hero colours
+            Animated rain and snowfall
+            Six manual weather theme previews
+            Automatic weather refresh
+        -->
+
+
+        <!-- ====================================== -->
         <!-- INTRODUCTION                           -->
         <!-- ====================================== -->
 
@@ -384,7 +424,7 @@
 
             </p>
 
-            <h2>Becoming, not just being.</h2>
+            <h2>Becoming, Not Just Being.</h2>
 
             <div class="story-layout">
 
@@ -461,7 +501,8 @@
         <!-- PERSONAL CHAPTERS                      -->
         <!-- ====================================== -->
 
-        <section class="featured reveal" id="chapters">
+        <section class="featured reveal"
+                 id="chapters">
 
             <p class="section-kicker">
 
@@ -476,8 +517,8 @@
                 Explore each chapter to discover the
                 experiences behind my journey.
 
-                The photographs are illustrative images
-                representing different parts of my story.
+                The chapter photographs illustrate
+                different parts of my story.
 
             </p>
 
@@ -501,9 +542,7 @@
             <div class="journey-chapter-grid">
 
 
-                <!-- ============================== -->
-                <!-- CHAPTER 01 - KUWAIT            -->
-                <!-- ============================== -->
+                <!-- CHAPTER 01 - KUWAIT -->
 
                 <article class="journey-chapter"
                          id="chapter-01">
@@ -540,9 +579,8 @@
 
                         <p class="journey-lead">
 
-                            Kuwait was home long before
-                            I knew what my future might
-                            look like.
+                            Kuwait was home long before I knew
+                            what my future might look like.
 
                         </p>
 
@@ -591,9 +629,7 @@
                 </article>
 
 
-                <!-- ============================== -->
-                <!-- CHAPTER 02 - SPORTS            -->
-                <!-- ============================== -->
+                <!-- CHAPTER 02 - SPORTS -->
 
                 <article class="journey-chapter"
                          id="chapter-02">
@@ -654,8 +690,8 @@
                             <p>
 
                                 I also played cricket and football
-                                for my school at the Under-17 and
-                                Under-19 levels, and captained
+                                for my school at the Under-17
+                                and Under-19 levels, and captained
                                 Under-19 cricket teams at several
                                 clubs.
 
@@ -663,19 +699,19 @@
 
                             <p>
 
-                                Captaincy taught me that leadership
-                                means bringing different
-                                personalities together, taking
-                                responsibility and making decisions
-                                under pressure.
+                                Captaincy taught me that
+                                leadership means bringing
+                                different personalities together,
+                                taking responsibility and making
+                                decisions under pressure.
 
                             </p>
 
                             <p>
 
                                 Those lessons have stayed with me
-                                well beyond the boundary of a
-                                cricket ground.
+                                well beyond the boundary of
+                                a cricket ground.
 
                             </p>
 
@@ -686,9 +722,7 @@
                 </article>
 
 
-                <!-- ============================== -->
-                <!-- CHAPTER 03 - CANADA            -->
-                <!-- ============================== -->
+                <!-- CHAPTER 03 - CANADA -->
 
                 <article class="journey-chapter"
                          id="chapter-03">
@@ -697,7 +731,7 @@
 
                         <img class="chapter-photo"
                              src="images/journey/canada.jpg"
-                             alt="Canadian university campus"
+                             alt="Dalhousie University campus in Halifax"
                              loading="lazy">
 
                         <span aria-hidden="true">
@@ -727,8 +761,7 @@
                         <p class="journey-lead">
 
                             Independence was a change,
-                            not something I saw as
-                            a hardship.
+                            not something I saw as a hardship.
 
                         </p>
 
@@ -748,9 +781,10 @@
                             <p>
 
                                 The transition brought a few
-                                surprises. From Kuwait's scorching
-                                summers to Canadian winters,
-                                there was a lot to get used to.
+                                surprises. From Kuwait's
+                                scorching summers to Canadian
+                                winters, there was a lot
+                                to get used to.
 
                             </p>
 
@@ -808,9 +842,7 @@
                 </article>
 
 
-                <!-- ============================== -->
-                <!-- CHAPTER 04 - CAREER            -->
-                <!-- ============================== -->
+                <!-- CHAPTER 04 - CAREER -->
 
                 <article class="journey-chapter"
                          id="chapter-04">
@@ -848,9 +880,9 @@
 
                         <p class="journey-lead">
 
-                            Every job has taught me
-                            something different about
-                            people and responsibility.
+                            Every job has taught me something
+                            different about people and
+                            responsibility.
 
                         </p>
 
@@ -888,10 +920,10 @@
                                 that effective sales involves
                                 more than selling a product.
 
-                                It requires understanding customers,
-                                identifying their needs and
-                                presenting suitable financial
-                                solutions.
+                                It requires understanding
+                                customers, identifying their
+                                needs and presenting suitable
+                                financial solutions.
 
                             </p>
 
@@ -932,9 +964,7 @@
                 </article>
 
 
-                <!-- ============================== -->
-                <!-- CHAPTER 05 - TECHNOLOGY        -->
-                <!-- ============================== -->
+                <!-- CHAPTER 05 - AMBITION -->
 
                 <article class="journey-chapter"
                          id="chapter-05">
@@ -1001,15 +1031,15 @@
 
                             <p>
 
-                                SQL is one of my favourite
-                                tools because of how effectively
-                                it allows me to explore and
+                                SQL is one of my favourite tools
+                                because of how effectively it
+                                allows me to explore and
                                 understand information.
 
                                 Python, which I began learning
                                 a few years ago, has also become
-                                an important part of my technical
-                                development.
+                                an important part of my
+                                technical development.
 
                             </p>
 
@@ -1055,9 +1085,7 @@
                 </article>
 
 
-                <!-- ============================== -->
-                <!-- CHAPTER 06 - PERSONAL LIFE     -->
-                <!-- ============================== -->
+                <!-- CHAPTER 06 - PERSONAL LIFE -->
 
                 <article class="journey-chapter"
                          id="chapter-06">
@@ -1158,8 +1186,8 @@
 
                                 There is still so much to
                                 learn and explore, and that
-                                is what makes the next chapter
-                                exciting.
+                                is what makes the next
+                                chapter exciting.
 
                             </p>
 
@@ -1191,13 +1219,13 @@
 
             <p class="section-intro">
 
-                Different experiences, different environments,
-                and one continuous journey of growth.
+                Different experiences, different
+                environments, and one continuous
+                journey of growth.
 
             </p>
 
             <div class="journey-timeline">
-
 
                 <article class="reveal">
 
@@ -1224,8 +1252,8 @@
                     <p>
 
                         Representing Kuwait in Under-19
-                        cricket, school sports and club
-                        captaincy.
+                        cricket, school sports and
+                        club captaincy.
 
                     </p>
 
@@ -1336,7 +1364,8 @@
         <!-- PERSONAL PHILOSOPHY                    -->
         <!-- ====================================== -->
 
-        <section class="about reveal" id="philosophy">
+        <section class="about reveal"
+                 id="philosophy">
 
             <p class="section-kicker">
 
@@ -1368,8 +1397,8 @@
             <p class="section-intro">
 
                 Sales has taught me the importance
-                of understanding people and communicating
-                value.
+                of understanding people and
+                communicating value.
 
                 I also believe that good decisions
                 take reflection, and that mistakes
@@ -1397,13 +1426,12 @@
 
             <p class="section-intro">
 
-                The goals that motivate me to
-                keep learning and moving forward.
+                The goals that motivate me to keep
+                learning and moving forward.
 
             </p>
 
             <div class="focus-container">
-
 
                 <article class="focus-card">
 
@@ -1413,9 +1441,8 @@
 
                     <p>
 
-                        Build a career connecting
-                        data, technology and business
-                        strategy.
+                        Build a career connecting data,
+                        technology and business strategy.
 
                     </p>
 
@@ -1463,7 +1490,8 @@
         <!-- PERSONAL BLOG                          -->
         <!-- ====================================== -->
 
-        <section class="featured reveal" id="journal">
+        <section class="featured reveal"
+                 id="journal">
 
             <p class="section-kicker">
 
@@ -1508,25 +1536,24 @@
 
                         <p>
 
-                            Being independent means
-                            taking responsibility for
-                            the decisions I make.
+                            Being independent means taking
+                            responsibility for the decisions
+                            I make.
 
                         </p>
 
                         <p>
 
-                            I prefer to think through
-                            my options, but I also know
-                            that mistakes are unavoidable.
+                            I prefer to think through my
+                            options, but I also know that
+                            mistakes are unavoidable.
 
                         </p>
 
                         <p>
 
-                            I want to use them as
-                            lessons rather than let
-                            them define me.
+                            I want to use them as lessons
+                            rather than let them define me.
 
                         </p>
 
@@ -1569,8 +1596,8 @@
 
                         <p>
 
-                            What interests me most is
-                            taking that information further:
+                            What interests me most is taking
+                            that information further:
                             finding patterns, creating
                             strategies and developing
                             solutions that can influence
@@ -1598,8 +1625,8 @@
                     <p>
 
                         Captaincy introduced me to
-                        responsibility long before
-                        my professional career began.
+                        responsibility long before my
+                        professional career began.
 
                     </p>
 
@@ -1609,8 +1636,8 @@
 
                         <p>
 
-                            Working toward a shared
-                            goal with different personalities
+                            Working toward a shared goal
+                            with different personalities
                             is a lesson I have carried
                             from cricket to event management
                             and sales.
@@ -1742,9 +1769,13 @@
     </footer>
 
 
-    <!-- EXTERNAL JAVASCRIPT -->
+    <!-- ========================================== -->
+    <!-- EXTERNAL JAVASCRIPT FILES                  -->
+    <!-- ========================================== -->
 
     <script src="main.js"></script>
+
+    <script src="journey-weather.js?v=1"></script>
 
 </body>
 
