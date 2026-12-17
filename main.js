@@ -712,3 +712,347 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
 });
+
+
+
+// =================================================
+// FUTURISTIC TECH CURSOR
+// =================================================
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    // Enable only for suitable mouse devices.
+
+    const cursorSupported = window.matchMedia(
+
+        "(hover: hover) and " +
+        "(pointer: fine) and " +
+        "(prefers-reduced-motion: no-preference)"
+
+    );
+
+
+    // Prevent duplicate cursor elements.
+
+    if (document.getElementById("techCursorDot")) {
+
+        return;
+
+    }
+
+
+    // =============================================
+    // CREATE CURSOR ELEMENTS
+    // =============================================
+
+    const cursorDot = document.createElement("div");
+
+    const cursorRing = document.createElement("div");
+
+
+    cursorDot.id = "techCursorDot";
+
+    cursorRing.id = "techCursorRing";
+
+
+    cursorDot.setAttribute("aria-hidden", "true");
+
+    cursorRing.setAttribute("aria-hidden", "true");
+
+
+    document.body.appendChild(cursorDot);
+
+    document.body.appendChild(cursorRing);
+
+
+    // =============================================
+    // CURSOR POSITION VARIABLES
+    // =============================================
+
+    let mouseX = 0;
+
+    let mouseY = 0;
+
+    let ringX = 0;
+
+    let ringY = 0;
+
+    let cursorVisible = false;
+
+    let animationFrame = null;
+
+
+    // =============================================
+    // SMOOTH CURSOR FOLLOWING ANIMATION
+    // =============================================
+
+    function animateCursor() {
+
+        animationFrame = null;
+
+        if (!cursorVisible) {
+
+            return;
+
+        }
+
+
+        // Smoothly move the ring toward the mouse.
+
+        ringX += (mouseX - ringX) * 0.18;
+
+        ringY += (mouseY - ringY) * 0.18;
+
+
+        cursorRing.style.left = ringX + "px";
+
+        cursorRing.style.top = ringY + "px";
+
+
+        // Continue animation until the ring catches up.
+
+        if (
+
+            Math.abs(mouseX - ringX) > 0.1 ||
+
+            Math.abs(mouseY - ringY) > 0.1
+
+        ) {
+
+            animationFrame =
+
+                requestAnimationFrame(animateCursor);
+
+        } else {
+
+            ringX = mouseX;
+
+            ringY = mouseY;
+
+            cursorRing.style.left = ringX + "px";
+
+            cursorRing.style.top = ringY + "px";
+
+        }
+
+    }
+
+
+    // =============================================
+    // HIDE CUSTOM CURSOR
+    // =============================================
+
+    function hideCursor() {
+
+        cursorVisible = false;
+
+        document.body.classList.remove(
+
+            "tech-cursor-active",
+
+            "tech-cursor-hover",
+
+            "tech-cursor-click"
+
+        );
+
+
+        if (animationFrame !== null) {
+
+            cancelAnimationFrame(animationFrame);
+
+            animationFrame = null;
+
+        }
+
+    }
+
+
+    // =============================================
+    // TRACK MOUSE MOVEMENT
+    // =============================================
+
+    document.addEventListener("pointermove", function (event) {
+
+        // Restore the standard cursor for touchscreens,
+        // text fields, reduced motion and open dialogs.
+
+        if (
+
+            !cursorSupported.matches ||
+
+            event.pointerType !== "mouse" ||
+
+            !(event.target instanceof Element) ||
+
+            event.target.closest(
+
+                "input, textarea, select, [contenteditable]"
+
+            ) ||
+
+            document.querySelector("dialog[open]")
+
+        ) {
+
+            hideCursor();
+
+            return;
+
+        }
+
+
+        mouseX = event.clientX;
+
+        mouseY = event.clientY;
+
+
+        // The centre dot follows the mouse immediately.
+
+        cursorDot.style.left = mouseX + "px";
+
+        cursorDot.style.top = mouseY + "px";
+
+
+        // Set the starting position when first visible.
+
+        if (!cursorVisible) {
+
+            ringX = mouseX;
+
+            ringY = mouseY;
+
+            cursorRing.style.left = ringX + "px";
+
+            cursorRing.style.top = ringY + "px";
+
+            cursorVisible = true;
+
+        }
+
+
+        document.body.classList.add(
+
+            "tech-cursor-active"
+
+        );
+
+
+        // Expand over interactive elements.
+
+        const interactiveElement = event.target.closest(
+
+            "a, button, summary, label, " +
+
+            "[role='button'], .project-card, " +
+
+            ".strength-detail, .journey-chapter, " +
+
+            ".certification-card, img"
+
+        );
+
+
+        document.body.classList.toggle(
+
+            "tech-cursor-hover",
+
+            Boolean(interactiveElement)
+
+        );
+
+
+        // Start smooth ring movement.
+
+        if (animationFrame === null) {
+
+            animationFrame =
+
+                requestAnimationFrame(animateCursor);
+
+        }
+
+    });
+
+
+    // =============================================
+    // CLICK ANIMATION
+    // =============================================
+
+    document.addEventListener("pointerdown", function (event) {
+
+        if (cursorVisible && event.pointerType === "mouse") {
+
+            document.body.classList.add(
+
+                "tech-cursor-click"
+
+            );
+
+        }
+
+    });
+
+
+    window.addEventListener("pointerup", function () {
+
+        document.body.classList.remove(
+
+            "tech-cursor-click"
+
+        );
+
+    });
+
+
+    window.addEventListener("pointercancel", hideCursor);
+
+
+    // =============================================
+    // CURSOR VISIBILITY
+    // =============================================
+
+    document.documentElement.addEventListener(
+
+        "pointerleave",
+
+        hideCursor
+
+    );
+
+
+    window.addEventListener("blur", hideCursor);
+
+
+    document.addEventListener("visibilitychange", function () {
+
+        if (document.hidden) {
+
+            hideCursor();
+
+        }
+
+    });
+
+
+    // Restore standard behaviour for keyboard users.
+
+    document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Tab" || event.key === "Escape") {
+
+            hideCursor();
+
+        }
+
+    });
+
+
+    // Respond to accessibility or device changes.
+
+    cursorSupported.addEventListener("change", hideCursor);
+
+});
+
+
+// END OF FUTURISTIC TECH CURSOR

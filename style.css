@@ -3575,3 +3575,202 @@ body[data-page="journey"].terminal-mode
 
 }
 
+
+
+/* ================================================= */
+/* FUTURISTIC TECH CURSOR                            */
+/* ================================================= */
+
+body {
+    --cursor-color: #75c8ff;
+    --cursor-glow: rgba(117, 200, 255, 0.45);
+    --cursor-fill: rgba(117, 200, 255, 0.12);
+}
+
+
+/* TERMINAL MODE CURSOR COLOURS */
+
+body.terminal-mode {
+    --cursor-color: #65ffb3;
+    --cursor-glow: rgba(101, 255, 179, 0.45);
+    --cursor-fill: rgba(101, 255, 179, 0.12);
+}
+
+
+/* CURSOR ELEMENTS */
+
+#techCursorDot,
+#techCursorRing {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    pointer-events: none;
+
+    z-index: 50000;
+
+    border-radius: 50%;
+
+    opacity: 0;
+
+    transform: translate(-50%, -50%);
+
+}
+
+
+/* GLOWING CENTRE DOT */
+
+#techCursorDot {
+
+    width: 7px;
+    height: 7px;
+
+    background: var(--cursor-color);
+
+    box-shadow:
+        0 0 2px #14263b,
+        0 0 10px var(--cursor-color),
+        0 0 20px var(--cursor-glow);
+
+    transition:
+        opacity 0.2s ease,
+        transform 0.2s ease,
+        background 0.3s ease;
+
+}
+
+
+/* OUTER CURSOR RING */
+
+#techCursorRing {
+
+    width: 35px;
+    height: 35px;
+
+    border: 1.5px solid var(--cursor-color);
+
+    background: transparent;
+
+    box-shadow:
+        0 0 2px #14263b,
+        0 0 15px var(--cursor-glow),
+        inset 0 0 8px var(--cursor-fill);
+
+    transition:
+        opacity 0.2s ease,
+        transform 0.25s ease,
+        background 0.25s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+
+}
+
+
+/* ACTIVATE CUSTOM CURSOR */
+
+body.tech-cursor-active #techCursorDot,
+body.tech-cursor-active #techCursorRing {
+
+    opacity: 1;
+
+}
+
+
+/* HIDE DEFAULT CURSOR ONLY WHEN CUSTOM CURSOR WORKS */
+
+body.tech-cursor-active:not(:has(dialog[open])),
+body.tech-cursor-active:not(:has(dialog[open])) * {
+
+    cursor: none !important;
+
+}
+
+
+/* DISABLE PREVIOUS CURSOR GLOW */
+
+body.tech-cursor-active #cursorGlow {
+
+    display: none;
+
+}
+
+
+/* EXPAND CURSOR OVER INTERACTIVE ELEMENTS */
+
+body.tech-cursor-hover #techCursorRing {
+
+    transform:
+        translate(-50%, -50%) scale(1.65);
+
+    background: var(--cursor-fill);
+
+    box-shadow:
+        0 0 20px var(--cursor-glow),
+        inset 0 0 12px var(--cursor-fill);
+
+}
+
+body.tech-cursor-hover #techCursorDot {
+
+    transform:
+        translate(-50%, -50%) scale(0.8);
+
+}
+
+
+/* CLICK ANIMATION */
+
+body.tech-cursor-click #techCursorRing {
+
+    transform:
+        translate(-50%, -50%) scale(0.65);
+
+    background: var(--cursor-fill);
+
+}
+
+body.tech-cursor-click #techCursorDot {
+
+    transform:
+        translate(-50%, -50%) scale(1.3);
+
+}
+
+
+/* RESTORE NORMAL CURSOR IN LIGHTBOX DIALOGS */
+
+body:has(dialog[open]) #techCursorDot,
+body:has(dialog[open]) #techCursorRing {
+
+    opacity: 0;
+
+}
+
+
+/* TOUCHSCREEN AND ACCESSIBILITY SUPPORT */
+
+@media (hover: none),
+       (pointer: coarse),
+       (prefers-reduced-motion: reduce) {
+
+    #techCursorDot,
+    #techCursorRing {
+
+        display: none !important;
+
+    }
+
+    body.tech-cursor-active,
+    body.tech-cursor-active * {
+
+        cursor: auto !important;
+
+    }
+
+}
+
+
+/* END OF FUTURISTIC TECH CURSOR */
+
